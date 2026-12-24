@@ -1,0 +1,34 @@
+# What NOT to upload to Vercel.
+#
+# Vercel's free tier caps uploads at 5000 files per 24h, and the first deploy from this repo
+# hit it: the default upload includes local build output, which is tens of thousands of small
+# files that the remote build is about to regenerate anyway. Pair this with `--archive=tgz`
+# (one upload instead of one per file).
+#
+# Only what the remote build genuinely needs is left: sources, the workspace manifests, the
+# lockfile, and the config at the root.
+
+# Build output — regenerated remotely
+.next
+dist
+.turbo
+out
+*.tsbuildinfo
+
+# The API and its container are deployed to Azure, not here. Vercel builds @akechi/web only
+# (see vercel.json buildCommand), but the uploader does not know that.
+apps/api/dist
+apps/api/prisma/migrations
+
+# Test and tooling artefacts
+coverage
+playwright-report
+test-results
+.storage
+apps/api/.storage
+
+# Local-only
+.env.local
+.vercel
+.vscode
+.idea

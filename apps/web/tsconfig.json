@@ -1,0 +1,29 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "lib": ["dom", "dom.iterable", "ES2022"],
+    "allowJs": false,
+    "skipLibCheck": true,
+    "strict": true,
+    "noUncheckedIndexedAccess": true,
+    "noEmit": true,
+    "esModuleInterop": true,
+    "module": "esnext",
+    "moduleResolution": "bundler",
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "jsx": "preserve",
+    "incremental": true,
+    "plugins": [{ "name": "next" }],
+    "paths": {
+      "@/*": ["./src/*"],
+      "@akechi/authz": ["../../packages/authz/src/index.ts"],
+      "@akechi/contracts": ["../../packages/contracts/src/index.ts"],
+      "@akechi/sdk": ["../../packages/sdk/src/index.ts"],
+      "@akechi/ui": ["../../packages/ui/src/index.ts"],
+      "@akechi/ui/tailwind-preset": ["../../packages/ui/src/tailwind-preset.ts"]
+    }
+  },
+  "include": ["next-env.d.ts", "**/*.ts", "**/*.tsx", ".next/types/**/*.ts"],
+  "exclude": ["node_modules"]
+}

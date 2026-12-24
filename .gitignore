@@ -1,0 +1,67 @@
+node_modules/
+.pnpm-store/
+
+# builds
+dist/
+build/
+.next/
+out/
+*.tsbuildinfo
+
+# env — the *.example templates are committed, real env files never are
+.env
+.env.*
+!.env.example
+!.env.production.example
+
+# test & coverage
+coverage/
+playwright-report/
+test-results/
+
+# prisma
+apps/api/prisma/*.db
+
+# tooling
+.turbo/
+.eslintcache
+.DS_Store
+Thumbs.db
+
+# terraform
+*.tfstate
+*.tfstate.*
+.terraform/
+*.tfvars
+!example.tfvars
+
+# editors
+.vscode/*
+!.vscode/extensions.json
+.idea/
+
+# Local storage-adapter files (STORAGE_DRIVER=local, dev only)
+.storage/
+apps/api/.storage/
+# Vercel CLI link state + the OIDC token it writes to .env.local.
+# It also appends a blanket `.env*` here, which is removed on sight: it sits after the
+# `!.env.example` negations above and cancels them, un-ignoring nothing and silently
+# re-ignoring the two templates the repo deliberately commits.
+.vercel
+
+# Ad-hoc verification scripts (run locally, not part of the suite).
+#
+# Named individually at first, which meant the next probe — `qb3.mjs`, written to find out why one
+# locator matched nothing — was committed by a `git add -A` and had to be taken back out. Anything
+# ad-hoc lives at the app root and needs `@playwright/test` resolution from there, so the pattern is
+# the rule now. The real suite is under `e2e/` and the app's own configs are named, not numbered.
+apps/web/*probe*.mjs
+apps/web/qb*.mjs
+apps/web/vitals.mjs
+apps/web/vitals.json
+apps/web/shots.mjs
+apps/web/shots/
+
+# The NestJS backend stays on disk for reference but is not part of this repository
+# (github.com/akechiwebcraft/laravel-lms is the Laravel product only).
+apps/api/

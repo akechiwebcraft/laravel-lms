@@ -1,0 +1,40 @@
+# Keep the build context to source. Without this file the context is the whole working
+# tree — node_modules, .next, dist, .git — which is hundreds of megabytes per build and,
+# worse, lets a host-built `node_modules` land on top of the one pnpm installed inside the
+# image (a Windows/macOS tree in a Linux image is a very confusing failure).
+node_modules
+**/node_modules
+.pnpm-store
+
+# Build output — the image builds its own.
+dist
+**/dist
+.next
+**/.next
+out
+**/out
+*.tsbuildinfo
+.turbo
+
+# Local state and test output
+.git
+.github
+.storage
+**/.storage
+coverage
+**/coverage
+playwright-report
+**/playwright-report
+test-results
+**/test-results
+
+# Secrets never belong in an image layer. The examples are harmless but pointless.
+.env
+.env.*
+
+# Docs and editor noise
+docs
+*.md
+!README.md
+.vscode
+.idea

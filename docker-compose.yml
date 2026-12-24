@@ -1,0 +1,155 @@
+# Akechi Lms — the whole stack, no cloud account required.
+# This file is a first-class deliverable: `docker compose up` must always boot the
+# entire product (docs/08-INFRA-DEVOPS.md §4). CI runs a smoke suite against it.
+
+name: akechi-lms
+
+services:
+  postgres:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: akechi
+      POSTGRES_PASSWORD: akechi
+      POSTGRES_DB: akechi
+    ports: ['5433:5432']
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+      - ./infrastructure/docker/postgres-init.sql:/docker-entrypoint-initdb.d/10-init.sql:ro
+    healthcheck:
+      test: ['CMD-SHELL', 'pg_isready -U akechi -d akechi']
+      interval: 5s
+      timeout: 5s
+      retries: 20
+
+  redis:
+    image: redis:7-alpine
+    command: ['redis-server', '--appendonly', 'yes']
+    ports: ['6379:6379']
+    volumes: [redisdata:/data]
+    healthcheck:
+      test: ['CMD', 'redis-cli', 'ping']
+      interval: 5s
+      timeout: 3s
+      retries: 20
+
+  # S3-compatible object storage — stands in for Azure Blob locally.
+  minio:
+    image: minio/minio:latest
+    command: ['server', '/data', '--console-address', ':9001']
+    environment:
+      MINIO_ROOT_USER: akechi
+      MINIO_ROOT_PASSWORD: akechi123
+    ports: ['9000:9000', '9001:9001']
+    volumes: [miniodata:/data]
+    healthcheck:
+      test: ['CMD', 'mc', 'ready', 'local']
+      interval: 10s
+      timeout: 5s
+      retries: 10
+
+  # Azure Blob Storage emulator — stands in for real Azure Blob locally (the Azure-primary
+  # object store; MinIO above is the S3-compatible free-tier fallback). Well-known dev account
+  # `devstoreaccount1`. Blob endpoint on :10000.
+  azurite:
+    image: mcr.microsoft.com/azure-storage/azurite:latest
+    command: ['azurite-blob', '--blobHost', '0.0.0.0', '--skipApiVersionCheck']
+    ports: ['10000:10000']
+    volumes: [azuritedata:/data]
+
+  meilisearch:
+    image: getmeili/meilisearch:v1.11
+    environment:
+      MEILI_MASTER_KEY: akechi-dev-key
+      MEILI_ENV: development
+    ports: ['7700:7700']
+    volumes: [meilidata:/meili_data]
+
+  # Catches every outbound email in development. UI on :8025
+  mailpit:
+    image: axllent/mailpit:latest
+    ports: ['1025:1025', '8025:8025']
+
+  api:
+    build:
+      context: .
+      dockerfile: infrastructure/docker/api.Dockerfile
+      target: development
+    command: ['pnpm', '--filter', '@akechi/api', 'dev']
+    env_file: [.env]
+    environment:
+      DATABASE_URL: postgresql://akechi_app:akechi_app@postgres:5432/akechi?schema=public
+      DIRECT_DATABASE_URL: postgresql://akechi:akechi@postgres:5432/akechi?schema=public
+      REDIS_URL: redis://redis:6379
+      # The compose stack has a Redis, so it runs the driver production runs. Otherwise the
+      # only path CI ever exercises is the in-memory one, and the Redis adapter would first
+      # be tried in production.
+      CACHE_DRIVER: redis
+      STORAGE_ENDPOINT: http://minio:9000
+      MEILI_URL: http://meilisearch:7700
+      SMTP_HOST: mailpit
+    ports: ['4000:4000']
+    depends_on:
+      postgres: { condition: service_healthy }
+      redis: { condition: service_healthy }
+    volumes:
+      - ./apps/api:/app/apps/api
+      - ./packages:/app/packages
+      # Anonymous volumes keep the container's own installs alive. Without them the bind
+      # mounts above cover /app/apps/api/node_modules and /app/packages/*/node_modules with
+      # whatever the host has there — on a fresh clone that is nothing, and on a developer's
+      # machine it is worse: pnpm symlinks into a Windows/macOS store that mean nothing in a
+      # Linux container. Either way the process dies on `Cannot find module '@nestjs/common'`.
+      - /app/apps/api/node_modules
+      - /app/packages/authz/node_modules
+      - /app/packages/contracts/node_modules
+      - /app/packages/sdk/node_modules
+      - /app/packages/ui/node_modules
+
+  worker:
+    build:
+      context: .
+      dockerfile: infrastructure/docker/api.Dockerfile
+      target: development
+    # `worker:dev` runs the TypeScript entrypoint through @swc-node/register. The plain
+    # `worker` script is `node dist/worker.js`, and this container is the *development*
+    # target with the source bind-mounted — there is no `dist/` inside it, so the plain
+    # script exits immediately and takes `docker compose up --wait` down with it.
+    command: ['pnpm', '--filter', '@akechi/api', 'worker:dev']
+    env_file: [.env]
+    environment:
+      DATABASE_URL: postgresql://akechi_app:akechi_app@postgres:5432/akechi?schema=public
+      DIRECT_DATABASE_URL: postgresql://akechi:akechi@postgres:5432/akechi?schema=public
+      REDIS_URL: redis://redis:6379
+      WORKER_QUEUES: media,ai,notification,report,scheduler
+    depends_on:
+      postgres: { condition: service_healthy }
+      redis: { condition: service_healthy }
+
+  web:
+    build:
+      context: .
+      dockerfile: infrastructure/docker/web.Dockerfile
+      target: development
+    command: ['pnpm', '--filter', '@akechi/web', 'dev']
+    env_file: [.env]
+    environment:
+      API_URL: http://api:4000
+    ports: ['3000:3000']
+    depends_on: [api]
+    volumes:
+      - ./apps/web:/app/apps/web
+      - ./packages:/app/packages
+      # See the api service — same reason. `next` itself lives in apps/web/node_modules.
+      - /app/apps/web/node_modules
+      - /app/apps/web/.next
+      - /app/packages/authz/node_modules
+      - /app/packages/contracts/node_modules
+      - /app/packages/sdk/node_modules
+      - /app/packages/ui/node_modules
+
+volumes:
+  pgdata:
+  redisdata:
+  miniodata:
+  azuritedata:
+  meilidata:

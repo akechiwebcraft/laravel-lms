@@ -1,0 +1,20 @@
+# Build output and generated files — Prettier has no business here, and without this the
+# CI format check walks apps/api/dist and apps/web/.next on every run.
+dist/
+**/dist/
+.next/
+**/.next/
+coverage/
+**/coverage/
+playwright-report/
+test-results/
+.turbo/
+pnpm-lock.yaml
+apps/api/prisma/migrations/
+
+# Markdown is authored by hand in this repo: prose wrapped at ~90 columns and compact
+# tables (`|---|---|`). Prettier reformats those tables by padding every cell to the width
+# of the widest one, which in docs/12-PROGRESS-TRACKER.md means single lines thousands of
+# characters wide. The cost is real and the benefit is nil, so markdown is excluded rather
+# than the format gate being left permanently red.
+*.md

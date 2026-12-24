@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Akechi">
+  <rect width="512" height="512" rx="96" fill="#4f46e5" />
+  <path
+    d="M256 128 L360 384 L308 384 L286 328 L226 328 L204 384 L152 384 Z M256 216 L238 282 L274 282 Z"
+    fill="#ffffff"
+  />
+</svg>

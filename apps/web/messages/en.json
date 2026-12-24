@@ -1,0 +1,4267 @@
+{
+  "common": {
+    "appName": "Akechi Lms",
+    "loading": "Loading…",
+    "error": "Something went wrong",
+    "retry": "Try again",
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "create": "Create",
+    "search": "Search…",
+    "noResults": "No results found",
+    "back": "Back",
+    "next": "Next",
+    "previous": "Previous",
+    "close": "Close",
+    "confirm": "Confirm",
+    "skipToContent": "Skip to content",
+    "remove": "Remove",
+    "dismiss": "Dismiss",
+    "saved": "Saved",
+    "undo": "Undo",
+    "signOutNow": "Sign out now",
+    "pagination": {
+      "label": "Pages",
+      "goToPage": "Go to page {page}",
+      "status": "Page {page} of {pages}"
+    }
+  },
+  "table": {
+    "selectAll": "Select all rows on this page",
+    "selectRow": "Select",
+    "selectedCount": "selected",
+    "sortBy": "Sort by",
+    "rowsPerPage": "Rows per page",
+    "page": "Page",
+    "previous": "Previous",
+    "next": "Next",
+    "showing": "Showing"
+  },
+  "notFound": {
+    "code": "404",
+    "title": "Page not found",
+    "body": "The page you’re looking for doesn’t exist or may have moved.",
+    "home": "Go to the dashboard"
+  },
+  "nav": {
+    "section": {
+      "main": "Learn",
+      "manage": "Teach",
+      "business": "Business",
+      "people": "People",
+      "admin": "Institute"
+    },
+    "dashboard": "Dashboard",
+    "courses": "Courses",
+    "manageCourses": "Manage Courses",
+    "categories": "Categories",
+    "learn": "My Learning",
+    "assessments": "Assessments",
+    "assignments": "Assignments",
+    "live": "Live Classes",
+    "batches": "Batches",
+    "qaInbox": "Q&A Inbox",
+    "gradebook": "Gradebook",
+    "students": "Students",
+    "teachers": "Teachers",
+    "interviews": "Interviews",
+    "placements": "Placements",
+    "crm": "Admissions",
+    "applications": "Applications",
+    "finance": "Finance",
+    "hr": "HR",
+    "certificates": "Certificates",
+    "reports": "Reports",
+    "cms": "CMS",
+    "admin": "Administration",
+    "settings": "Settings",
+    "questionBanks": "Question Banks",
+    "myAssessments": "My assessments",
+    "myAssignments": "My assignments",
+    "myGrades": "My grades",
+    "myCertificates": "My certificates",
+    "myInvoices": "My fees",
+    "myLive": "My classes",
+    "family": "Family",
+    "attendance": "Attendance",
+    "pricing": "Pricing",
+    "financeReports": "Collections",
+    "exports": "Exports",
+    "staff": "Staff",
+    "leave": "Leave",
+    "staffRegister": "Staff register",
+    "risk": "Falling behind",
+    "myPath": "What to study next",
+    "practice": "Interview practice",
+    "marketplace": "Shared courses"
+  },
+  "admin": {
+    "users": "Users",
+    "roles": "Roles & Permissions",
+    "branding": "Branding",
+    "domains": "Domains",
+    "integrations": "Integrations",
+    "flags": "Feature Flags",
+    "audit": "Audit Log",
+    "deliveries": "Email Deliveries",
+    "jobs": "Background Jobs",
+    "storage": "Storage",
+    "webhooks": "Webhooks",
+    "apiKeys": "API Keys",
+    "invitations": "Invitations",
+    "indexSubtitle": "Everything about this institute and who can do what in it.",
+    "ownAccountLink": "Looking for your own password or devices? That is in Settings.",
+    "compliance": "Compliance",
+    "gradeScales": "Grade scales",
+    "site": "Public website",
+    "platform": "Platform",
+    "fields": "Extra fields & approvals",
+    "evidence": "Compliance evidence"
+  },
+  "auth": {
+    "signIn": "Sign in",
+    "signOut": "Sign out",
+    "signingOut": "Signing you out…",
+    "signedOutIdle": "You were signed out because this session was left inactive for 30 minutes.",
+    "signedOutExpired": "You were signed out because sessions end after 12 hours. Please sign in again.",
+    "idleWarningTitle": "Still there?",
+    "idleWarningBody": "You will be signed out in {seconds} seconds because this session has been inactive. Anything unsaved on this page would be lost.",
+    "staySignedIn": "Stay signed in",
+    "email": "Email address",
+    "password": "Password",
+    "forgotPassword": "Forgot password?",
+    "resetPassword": "Reset password",
+    "mfaRequired": "Enter your verification code",
+    "mfaHint": "Use the 6-digit code from your authenticator app, or one of your recovery codes.",
+    "verify": "Verify",
+    "selectTenant": "Select your organization",
+    "orContinueWith": "or continue with",
+    "continueWith": "Continue with {provider}",
+    "backToSignIn": "Back to sign in",
+    "forgotTitle": "Reset your password",
+    "forgotIntro": "Enter the email address you sign in with and we will send you a link to choose a new password.",
+    "forgotSent": "If {email} has an account, a reset link is on its way. The link works once and expires in an hour.",
+    "sendResetLink": "Send reset link",
+    "resetTitle": "Choose a new password",
+    "resetIntro": "Use at least {min} characters. Setting a new password signs you out everywhere else.",
+    "newPassword": "New password",
+    "confirmPassword": "Confirm password",
+    "passwordsDoNotMatch": "Those passwords do not match",
+    "passwordTooShort": "Use at least {min} characters",
+    "resetDone": "Your password has been changed and every other session was signed out.",
+    "resetLinkMissing": "This reset link is incomplete. Request a new one.",
+    "requestNewLink": "Request a new link",
+    "inviteTitle": "Join {tenantName}",
+    "inviteIntro": "You have been invited as {role}. Your sign-in email will be {email}.",
+    "inviteExistingAccount": "This email already has an Akechi Lms account. Accept the invitation, then sign in as usual.",
+    "inviteJoined": "You have joined {tenantName}. Sign in to get started.",
+    "inviteInvalidTitle": "This invitation is no longer valid",
+    "inviteInvalidBody": "The link may have expired, been used already, or been withdrawn. Ask whoever invited you to send a new one.",
+    "acceptInvitation": "Accept invitation",
+    "fullName": "Full name",
+    "choosePassword": "Choose a password ({min}+ characters)",
+    "signUpTitle": "Create your account",
+    "signUpIntro": "Set up your account to get started",
+    "createAccount": "Create account",
+    "chooseRole": "I am a",
+    "haveAccount": "Already have an account?",
+    "noAccount": "Don't have an account?",
+    "signUpLink": "Sign up",
+    "signUpUnavailable": "Sign-up isn't available here. Please use your institute's own address.",
+    "signUpNeedsSignIn": "Your account was created — sign in to continue.",
+    "phone": "Mobile number",
+    "phoneHint": "10-digit mobile number, or with country code (e.g. +44…)",
+    "phoneInvalid": "Enter a valid mobile number — 10 digits starting with 6–9, or with your country code."
+  },
+  "dashboard": {
+    "welcome": "Welcome back, {name}",
+    "recentActivity": "Recent Activity",
+    "quickActions": "Quick Actions",
+    "title": "Dashboard",
+    "subtitle": "What needs you today.",
+    "insights": "At a glance",
+    "due": {
+      "title": "Due soon",
+      "all": "All assignments",
+      "overdue": "Overdue"
+    },
+    "live": {
+      "title": "Upcoming classes",
+      "all": "Timetable"
+    },
+    "continue": {
+      "title": "Continue learning",
+      "all": "All my courses"
+    },
+    "fees": {
+      "title": "Fees due",
+      "all": "All invoices"
+    },
+    "certificates": "{count, plural, one {# certificate earned} other {# certificates earned}}",
+    "teaching": {
+      "title": "Your classes today",
+      "all": "Timetable",
+      "marked": "{marked} marked · {present} present"
+    },
+    "empty": {
+      "title": "Nothing here yet",
+      "body": "You are not enrolled on a course and have nothing assigned. Browse what the institute teaches to get started.",
+      "cta": "Browse courses"
+    }
+  },
+  "courses": {
+    "title": "Courses",
+    "subtitle": "Create and manage your course catalogue.",
+    "new": "New course",
+    "saving": "Saving…",
+    "uncategorised": "Uncategorised",
+    "allCategories": "All categories",
+    "count": "{count, plural, =0 {No courses} one {# course} other {# courses}}",
+    "empty": {
+      "title": "No courses yet",
+      "body": "Create your first course to start building your catalogue.",
+      "cta": "Create a course"
+    },
+    "loadError": "We couldn't load your courses. Please try again.",
+    "table": {
+      "title": "Title",
+      "category": "Category",
+      "level": "Level",
+      "status": "Status",
+      "price": "Price",
+      "updated": "Updated",
+      "actions": "Actions"
+    },
+    "form": {
+      "createTitle": "New course",
+      "editTitle": "Edit course",
+      "title": "Title",
+      "titlePlaceholder": "e.g. Introduction to Algebra",
+      "summary": "Summary",
+      "description": "Description",
+      "category": "Category",
+      "level": "Level",
+      "language": "Language",
+      "price": "Price (major units)",
+      "duration": "Duration (minutes)",
+      "courseDuration": "Course duration (days)",
+      "courseDurationHint": "How many days a learner keeps access, counted from the day they enrolled. Leave empty for lifetime access. Changing it also updates learners already enrolled — anyone enrolled longer ago than the new duration loses access straight away.",
+      "selfEnrolment": "Open for self-enrolment",
+      "selfEnrolmentHint": "Learners can join this course themselves from the catalog once it is published. Free courses only — there is no payment step yet."
+    },
+    "delete": {
+      "confirm": "Delete this course? An administrator can restore it.",
+      "action": "Delete",
+      "title": "Delete “{title}”?"
+    },
+    "level": {
+      "BEGINNER": "Beginner",
+      "INTERMEDIATE": "Intermediate",
+      "ADVANCED": "Advanced"
+    },
+    "status": {
+      "DRAFT": "Draft",
+      "IN_REVIEW": "In review",
+      "PUBLISHED": "Published",
+      "ARCHIVED": "Archived"
+    },
+    "currentStatus": "Status",
+    "duplicate": "Duplicate",
+    "transition": {
+      "submit": "Submit for review",
+      "approve": "Approve & publish",
+      "reject": "Send back to draft",
+      "publish": "Publish",
+      "unpublish": "Unpublish",
+      "archive": "Archive",
+      "restore": "Restore"
+    },
+    "pagination": "Course pages"
+  },
+  "catalog": {
+    "title": "Course catalog",
+    "subtitle": "{count, plural, =0 {No published courses yet} one {# published course} other {# published courses}}",
+    "createCourse": "Create course",
+    "loadError": "Could not load the catalog.",
+    "noAccess": {
+      "title": "No catalog access",
+      "body": "Your account cannot browse courses. Ask an administrator."
+    },
+    "empty": {
+      "title": "Nothing published yet",
+      "body": "When a teacher publishes a course, it will appear here.",
+      "filtered": "No course matches those filters.",
+      "clear": "Clear filters",
+      "cta": "Go to my courses"
+    },
+    "filters": {
+      "label": "Search the catalog",
+      "search": "Search",
+      "searchPlaceholder": "Course name or summary",
+      "level": "Level",
+      "anyLevel": "Any level",
+      "category": "Category",
+      "anyCategory": "Any category",
+      "apply": "Apply"
+    },
+    "level": {
+      "BEGINNER": "Beginner",
+      "INTERMEDIATE": "Intermediate",
+      "ADVANCED": "Advanced"
+    },
+    "free": "Free",
+    "enrolled": "Enrolled",
+    "pagination": "Catalog pages",
+    "prev": "Previous",
+    "next": "Next",
+    "pageOf": "Page {page} of {pages}",
+    "backToCatalog": "Back to catalog",
+    "about": "About this course",
+    "syllabus": "What you will cover",
+    "noOutline": "The outline for this course is not published yet.",
+    "preview": "Preview",
+    "lessonCount": "{count, plural, =0 {No lessons} one {# lesson} other {# lessons}}",
+    "duration": "{minutes} min total",
+    "minutes": "{minutes} min",
+    "join": "Join this course",
+    "joinError": "Could not join this course.",
+    "closed": "This course is not open to join. Ask your teacher for an invite code.",
+    "continue": "Continue learning",
+    "goToPage": "Go to page {page}"
+  },
+  "categories": {
+    "title": "Categories",
+    "subtitle": "Organise your catalogue into categories.",
+    "new": "New category",
+    "uncategorised": "Uncategorised",
+    "count": "{count, plural, =0 {No categories} one {# category} other {# categories}}",
+    "courseCount": "{count, plural, =0 {No courses} one {# course} other {# courses}}",
+    "empty": {
+      "title": "No categories yet",
+      "body": "Create a category to start organising your courses.",
+      "cta": "Create a category"
+    },
+    "loadError": "We couldn't load categories. Please try again.",
+    "table": {
+      "name": "Name",
+      "courses": "Courses",
+      "actions": "Actions"
+    },
+    "form": {
+      "createTitle": "New category",
+      "editTitle": "Edit category",
+      "name": "Name",
+      "namePlaceholder": "e.g. Mathematics",
+      "description": "Description"
+    },
+    "delete": {
+      "confirm": "Delete this category? Courses in it become uncategorised.",
+      "action": "Delete",
+      "title": "Delete “{name}”?"
+    }
+  },
+  "structure": {
+    "title": "Course outline",
+    "back": "Back to courses",
+    "empty": {
+      "title": "No modules yet",
+      "body": "Build the outline by adding your first module.",
+      "cta": "Add module"
+    },
+    "addModule": "Add module",
+    "addUnit": "Add unit",
+    "addLesson": "Add lesson",
+    "module": "Module",
+    "unit": "Unit",
+    "lesson": "Lesson",
+    "newModule": "New module title",
+    "newUnit": "New unit title",
+    "newLesson": "New lesson title",
+    "moveUp": "Move up",
+    "moveDown": "Move down",
+    "rename": "Rename",
+    "remove": "Remove",
+    "removeModuleConfirm": "Remove this module and everything inside it?",
+    "removeUnitConfirm": "Remove this unit and its lessons?",
+    "removeLessonConfirm": "Remove this lesson?",
+    "preview": "Preview",
+    "lessonCount": "{count, plural, =0 {No lessons} one {# lesson} other {# lessons}}",
+    "kind": {
+      "VIDEO": "Video",
+      "TEXT": "Reading",
+      "QUIZ": "Quiz",
+      "ASSIGNMENT": "Assignment",
+      "LIVE": "Live class",
+      "FILE": "File"
+    }
+  },
+  "enrollments": {
+    "title": "Enrolled learners",
+    "count": "{count, plural, =0 {No learners enrolled} one {# learner} other {# learners}}",
+    "learner": "Learner",
+    "email": "Email",
+    "enrolled": "Enrolled",
+    "access": "Access",
+    "accessUntil": "Until {date}",
+    "accessExpired": "Expired {date}",
+    "accessUnlimited": "No limit",
+    "statusLabel": "Status",
+    "status": {
+      "ACTIVE": "Active",
+      "COMPLETED": "Completed",
+      "CANCELLED": "Cancelled"
+    },
+    "actions": "Actions",
+    "enroll": "Enrol",
+    "emailLabel": "Learner email address",
+    "emailPlaceholder": "learner@institute.example",
+    "remove": "Remove learner",
+    "removeConfirm": "Remove {name} from this course?",
+    "enrollError": "Could not enrol that learner. Check the email address and try again.",
+    "publishFirst": "Publish this course before enrolling learners.",
+    "empty": {
+      "title": "No one is enrolled yet",
+      "body": "Enrol a learner by their email address to give them access."
+    },
+    "bulk": {
+      "toggle": "Enrol several at once",
+      "label": "Email addresses",
+      "placeholder": "sana@institute.example, arjun@institute.example\nmeera@institute.example",
+      "help": "Paste emails separated by commas, spaces or new lines.",
+      "parsed": "{count, plural, =0 {No valid addresses} one {# address} other {# addresses}} ready",
+      "skipped": "{count, plural, =0 {} one {# entry skipped (not an email)} other {# entries skipped (not emails)}}",
+      "tooMany": "Enrol at most {max} learners at a time.",
+      "submit": "{count, plural, =0 {Enrol all} other {Enrol #}}",
+      "error": "Could not enrol those learners. Try again.",
+      "summary": "{enrolled} enrolled · {already} already enrolled · {notMember} not a member",
+      "outcome": {
+        "ENROLLED": "Enrolled",
+        "ALREADY_ENROLLED": "Already enrolled",
+        "NOT_A_MEMBER": "Not a member of this institute"
+      }
+    },
+    "removeBody": "Their progress is kept, so re-enrolling them restores it."
+  },
+  "batches": {
+    "title": "Batches",
+    "subtitle": "Group enrolled learners into sections or cohorts.",
+    "empty": "No batches yet. Create one to organise learners into sections.",
+    "genericError": "Something went wrong. Please try again.",
+    "nameLabel": "Batch name",
+    "namePlaceholder": "e.g. Section A",
+    "codeLabel": "Code",
+    "codePlaceholder": "A1",
+    "capacityLabel": "Capacity",
+    "capacityPlaceholder": "Optional",
+    "create": "Create batch",
+    "status": {
+      "ACTIVE": "Active",
+      "ARCHIVED": "Archived"
+    },
+    "memberCount": "Members: {count}",
+    "activate": "Activate",
+    "archive": "Archive",
+    "delete": "Delete batch",
+    "deleteConfirm": "Delete the batch “{name}”? Its learners keep their enrolments.",
+    "noMembers": "No learners in this batch yet.",
+    "batchFull": "This batch is full.",
+    "allAssigned": "Every enrolled learner is already in a batch.",
+    "addLearner": "Add learner",
+    "choosePlaceholder": "Choose a learner…",
+    "remove": "Remove from batch",
+    "moveToLabel": "Move {name} to another batch",
+    "moveToPlaceholder": "Move to…",
+    "move": "Move {name}",
+    "batchFullWaitlist": "This batch is full — add learners to the waitlist below.",
+    "waitlistTitle": "Waitlist",
+    "waitlistEmpty": "No one is waiting for a seat.",
+    "waitlistAdd": "Add to waitlist",
+    "waitlistRemove": "Remove from waitlist",
+    "waitlistAllQueued": "Every free learner is already placed or waiting.",
+    "promote": "Promote",
+    "waitlistFullHint": "Free a seat before promoting from the waitlist.",
+    "deleteBody": "{count, plural, =0 {Nobody is in this batch.} one {# learner is moved back to the course with no batch.} other {# learners are moved back to the course with no batch.}}"
+  },
+  "analytics": {
+    "title": "Progress analytics",
+    "subtitle": "How enrolled learners are moving through this course.",
+    "enrolled": "Enrolled",
+    "completedCourse": "Completed course",
+    "completionRate": "Completion",
+    "noLessons": "Add lessons to see progress analytics.",
+    "noLearners": "No learners enrolled yet.",
+    "doneOf": "{done} of {total}"
+  },
+  "courseVersions": {
+    "title": "Version history",
+    "subtitle": "A snapshot is saved every time this course is published.",
+    "empty": "No versions yet — publishing this course will record its first version.",
+    "version": "Version {number}",
+    "current": "current",
+    "modules": "{count, plural, one {# module} other {# modules}}",
+    "units": "{count, plural, one {# unit} other {# units}}",
+    "lessons": "{count, plural, one {# lesson} other {# lessons}}",
+    "restore": "Restore",
+    "restoring": "Restoring…",
+    "restoreConfirm": "Restore this course's content to version {number}? Your current draft outline will be replaced.",
+    "restoreDraftOnly": "Move the course to Draft to restore a past version.",
+    "compare": "Compare with v{number}",
+    "comparing": "Comparing…",
+    "hideDiff": "Hide changes",
+    "diffError": "Could not load the changes.",
+    "diffFromTo": "Changes from v{from} to v{to}",
+    "diffIdentical": "No differences — these versions are identical.",
+    "diffSettings": "Settings",
+    "diffOutline": "Outline",
+    "changeAdded": "Added",
+    "changeRemoved": "Removed",
+    "changeModified": "Changed",
+    "restoreTitle": "Restore version {number}?"
+  },
+  "aiOutline": {
+    "title": "Suggest an outline",
+    "subtitle": "Describe the course and get a draft outline to review. Nothing is added until you choose to add it.",
+    "topicLabel": "What is the course about?",
+    "topicPlaceholder": "e.g. Class 10 Trigonometry",
+    "levelLabel": "Level",
+    "hoursLabel": "Hours",
+    "hoursPlaceholder": "20",
+    "notesLabel": "Anything else? (optional)",
+    "notesPlaceholder": "Audience, syllabus points to cover, topics to leave out…",
+    "generate": "Suggest an outline",
+    "generating": "Thinking…",
+    "generateError": "Could not generate a suggestion. Try again, or build the outline yourself.",
+    "draftNote": "A suggestion only — nothing is saved to the course.",
+    "previewTitle": "Suggested: {modules} modules, {units} units, {lessons} lessons",
+    "provenance": "{provider} · {model} · prompt {promptVersion}",
+    "fromCache": "reused from an earlier identical request",
+    "apply": "Add to this course",
+    "applying": "Adding…",
+    "applyNote": "Added after your existing modules. Nothing is replaced.",
+    "applyDenied": "You don't have permission to add modules, units and lessons to this course.",
+    "applyError": "Could not add the outline to the course.",
+    "appliedSummary": "Added {modules} modules, {units} units and {lessons} lessons to the outline above.",
+    "level": {
+      "BEGINNER": "Beginner",
+      "INTERMEDIATE": "Intermediate",
+      "ADVANCED": "Advanced"
+    },
+    "kind": {
+      "VIDEO": "Video",
+      "TEXT": "Reading",
+      "QUIZ": "Quiz",
+      "ASSIGNMENT": "Assignment",
+      "LIVE": "Live class",
+      "FILE": "File"
+    }
+  },
+  "timetable": {
+    "title": "Timetable",
+    "empty": "No classes scheduled for this batch yet.",
+    "titleLabel": "Class",
+    "titlePlaceholder": "e.g. Algebra lecture",
+    "dayLabel": "Day",
+    "startLabel": "Start",
+    "endLabel": "End",
+    "locationLabel": "Location",
+    "locationPlaceholder": "Optional",
+    "add": "Add class",
+    "remove": "Remove class",
+    "badTime": "Set a start and end time, with the end after the start.",
+    "scheduleTitle": "My schedule",
+    "inBatch": "Batch: {name}",
+    "noSchedule": "No classes are scheduled for your batch yet.",
+    "notBatched": "You are not in a batch for this course yet, so there is no schedule.",
+    "day": {
+      "MON": "Mon",
+      "TUE": "Tue",
+      "WED": "Wed",
+      "THU": "Thu",
+      "FRI": "Fri",
+      "SAT": "Sat",
+      "SUN": "Sun"
+    }
+  },
+  "invites": {
+    "title": "Invite codes",
+    "subtitle": "Share a code so learners can enrol themselves.",
+    "empty": "No invite codes yet. Generate one to let learners self-enrol.",
+    "generate": "Generate code",
+    "maxUsesLabel": "Max uses",
+    "maxUsesPlaceholder": "Unlimited",
+    "expiresLabel": "Expires",
+    "publishFirst": "Publish this course before creating invite codes.",
+    "copy": "Copy",
+    "copied": "Copied",
+    "revoke": "Revoke code",
+    "revokeConfirm": "Revoke this invite code? Learners can no longer use it.",
+    "status": {
+      "ACTIVE": "Active",
+      "REVOKED": "Revoked"
+    },
+    "usesLabel": "{used} used",
+    "expiresOn": "Expires {date}",
+    "noExpiry": "No expiry",
+    "genericError": "Something went wrong. Please try again."
+  },
+  "learn": {
+    "title": "My courses",
+    "subtitle": "{count, plural, =0 {You are not enrolled in any course yet} one {# enrolled course} other {# enrolled courses}}",
+    "enrolledOn": "Enrolled {date}",
+    "completed": "Completed",
+    "completedOn": "Completed {date}",
+    "accessUntil": "Access until {date}",
+    "daysLeft": "{count, plural, one {# day left} other {# days left}}",
+    "accessExpired": "Access expired {date}",
+    "accessExpiredHint": "Ask your teacher or administrator to renew your access.",
+    "loadError": "Could not load your courses.",
+    "noAccess": {
+      "title": "No learning access",
+      "body": "Your account does not have access to enrolled courses. Ask an administrator."
+    },
+    "empty": {
+      "title": "No courses yet",
+      "body": "Browse the catalog to see what your institute publishes, or enter an invite code above.",
+      "cta": "Browse the catalog"
+    },
+    "level": {
+      "BEGINNER": "Beginner",
+      "INTERMEDIATE": "Intermediate",
+      "ADVANCED": "Advanced"
+    },
+    "redeem": {
+      "label": "Have an invite code?",
+      "placeholder": "Enter code",
+      "join": "Join course",
+      "error": "That code didn't work. Check it and try again.",
+      "success": "You're enrolled — your new course is below."
+    }
+  },
+  "chapters": {
+    "title": "Chapters",
+    "empty": "No chapters yet.",
+    "add": "Add chapter",
+    "remove": "Remove chapter",
+    "titleLabel": "Chapter title",
+    "titlePlaceholder": "e.g. Introduction",
+    "timeLabel": "Start time",
+    "timePlaceholder": "1:30",
+    "badTime": "Enter a title and a start time like 1:30.",
+    "loadError": "Could not load chapters.",
+    "addError": "Could not add that chapter. Try again."
+  },
+  "lessonContent": {
+    "title": "Lesson content",
+    "label": "Lesson content",
+    "present": "written",
+    "none": "empty",
+    "placeholder": "Write the lesson here.\n\n# A heading\n- a point\n- another point",
+    "syntaxHint": "Markdown: # heading, - list, **bold**, *italic*, `code`, [link](https://…).",
+    "preview": "Preview",
+    "previewEmpty": "Nothing to preview yet.",
+    "edit": "Edit",
+    "saved": "Saved",
+    "unsaved": "Unsaved changes",
+    "readOnly": "You don't have permission to edit this lesson.",
+    "loadError": "Could not load this lesson's content.",
+    "saveError": "Could not save this lesson's content.",
+    "suggest": "Suggest content",
+    "suggesting": "Writing…",
+    "suggestReplaceConfirm": "Replace what you've written with a suggestion? Your text has not been saved yet.",
+    "suggestedBy": "Suggested by {provider} · {model}",
+    "suggestFromCache": "reused from an earlier identical request",
+    "suggestDraftNote": "review and edit before saving",
+    "suggestError": "Could not write a suggestion. Try again, or write the lesson yourself.",
+    "suggestReplaceTitle": "Replace what you have written?",
+    "suggestReplace": "Replace"
+  },
+  "player": {
+    "back": "Back to my courses",
+    "daysLeft": "{count, plural, one {# day of access left} other {# days of access left}}",
+    "accessEnds": "Access ends {date}",
+    "upNext": "Up next",
+    "previousLesson": "Previous: {title}",
+    "nextLesson": "Next: {title}",
+    "youtubeEmbedTitle": "YouTube video ({id})",
+    "vimeoEmbedTitle": "Vimeo video ({id})",
+    "loading": "Loading…",
+    "readingError": "Could not load this lesson's reading.",
+    "progress": "{completed} of {total} lessons complete",
+    "percent": "{percent}%",
+    "progressLabel": "Course progress",
+    "complete": "Course complete — you've finished every lesson.",
+    "resumeFrom": "Resume from {time}",
+    "exportNotes": "Export my notes",
+    "exportCsv": "CSV",
+    "exportMarkdown": "Markdown",
+    "markComplete": "Mark complete",
+    "completed": "Completed",
+    "saveError": "Could not save your progress. Please try again.",
+    "loadError": "Could not load this course.",
+    "showContent": "Show content",
+    "hideContent": "Hide content",
+    "showLesson": "Open lesson",
+    "hideLesson": "Close lesson",
+    "contentLoading": "Loading content…",
+    "contentError": "Could not load this lesson's content.",
+    "noContent": "No content has been added to this lesson yet.",
+    "openFile": "Open file",
+    "notEnrolled": {
+      "title": "You are not enrolled in this course",
+      "body": "Ask an administrator to enrol you, then it will appear under My courses."
+    },
+    "notSynced": "Not synced",
+    "offlineTitle": "You're offline — your progress is saved on this device and will sync automatically.",
+    "offlineSyncing": "Some progress is still waiting to sync.",
+    "offlineQueued": "{count, plural, one {# change waiting} other {# changes waiting}}",
+    "offlineSyncNow": "Sync now"
+  },
+  "notes": {
+    "title": "My notes",
+    "empty": "No notes yet. Jot something down as you learn.",
+    "placeholder": "Write a note…",
+    "addLabel": "Write a note",
+    "editLabel": "Edit note",
+    "add": "Add note",
+    "atCurrentTime": "At current time",
+    "edit": "Edit note",
+    "remove": "Delete note",
+    "save": "Save",
+    "cancel": "Cancel",
+    "removeConfirm": "Delete this note?",
+    "seekTo": "Jump to {time}",
+    "loadError": "Could not load your notes.",
+    "saveError": "Could not save your note. Please try again.",
+    "removeTitle": "Delete this note?"
+  },
+  "qa": {
+    "title": "Questions & answers",
+    "empty": "No questions yet. Ask the first one.",
+    "askLabel": "Ask a question about this lesson",
+    "askPlaceholder": "Ask a question about this lesson…",
+    "ask": "Ask",
+    "answerLabel": "Write an answer",
+    "answerPlaceholder": "Write an answer…",
+    "answer": "Answer",
+    "answerCta": "Answer",
+    "noAnswers": "No answers yet.",
+    "instructor": "Instructor",
+    "you": "You",
+    "learner": "Learner",
+    "resolvedBadge": "Resolved",
+    "markResolved": "Mark resolved",
+    "reopen": "Reopen",
+    "removeQuestion": "Delete question",
+    "removeAnswer": "Delete answer",
+    "removeQuestionConfirm": "Delete this question and all its answers?",
+    "removeAnswerConfirm": "Delete this answer?",
+    "loadError": "Could not load the discussion.",
+    "saveError": "Could not save. Please try again."
+  },
+  "qaInbox": {
+    "title": "Q&A Inbox",
+    "subtitle": "{count, plural, =0 {No questions} =1 {1 question} other {# questions}} from learners",
+    "filterOpen": "Open",
+    "filterAll": "All",
+    "empty": "Nothing to answer",
+    "emptyOpen": "No open questions right now. Learners' questions land here for you to answer.",
+    "emptyAll": "No questions have been asked yet.",
+    "viewAll": "View all questions",
+    "backToDashboard": "Back to dashboard",
+    "loadError": "Could not load the Q&A inbox.",
+    "noAccess": "You do not have permission to moderate Q&A.",
+    "inCourse": "{course} · {lesson}",
+    "openLesson": "Open in course",
+    "answersCount": "{count, plural, =0 {No answers} =1 {1 answer} other {# answers}}",
+    "resolvedBadge": "Resolved",
+    "markResolved": "Mark resolved",
+    "reopen": "Reopen",
+    "removeQuestion": "Delete question",
+    "removeAnswer": "Delete answer",
+    "removeQuestionConfirm": "Delete this question and all its answers?",
+    "removeAnswerConfirm": "Delete this answer?",
+    "answerLabel": "Write an answer",
+    "answerPlaceholder": "Write an answer…",
+    "answer": "Answer",
+    "instructor": "Instructor",
+    "you": "You",
+    "learner": "Learner",
+    "saveError": "Could not save. Please try again."
+  },
+  "media": {
+    "title": "Media",
+    "empty": "No media attached to this lesson yet.",
+    "upload": "Upload media",
+    "uploading": "Uploading…",
+    "addLink": "Add video link",
+    "videoUrl": "Video URL",
+    "videoUrlPlaceholder": "Paste a YouTube or Vimeo link",
+    "preview": "Preview",
+    "remove": "Remove media",
+    "removeConfirm": "Remove this media file?",
+    "loadError": "Could not load media.",
+    "uploadError": "Upload failed. Check the file type and size, then try again.",
+    "linkError": "That link isn't a supported video. Paste a YouTube or Vimeo URL.",
+    "captions": "Captions",
+    "captionsEmpty": "No captions yet. Add a WebVTT track so this is accessible.",
+    "addCaption": "Add captions",
+    "captionFile": "Choose .vtt file",
+    "captionLanguage": "Caption language code",
+    "captionLabel": "Caption label",
+    "captionRemove": "Remove captions",
+    "captionRemoveConfirm": "Remove this caption track?",
+    "captionsLoadError": "Could not load captions.",
+    "captionError": "Caption upload failed. It must be a WebVTT (.vtt) file.",
+    "kind": {
+      "VIDEO": "Video",
+      "AUDIO": "Audio",
+      "DOCUMENT": "Document",
+      "IMAGE": "Image"
+    }
+  },
+  "shell": {
+    "toggleSidebar": "Menu",
+    "nav": "Main navigation",
+    "closeNav": "Close navigation"
+  },
+  "palette": {
+    "title": "Command palette",
+    "open": "Open command palette",
+    "placeholder": "Search for a page or action…",
+    "searching": "Searching…",
+    "searchError": "Search is unavailable right now",
+    "coursesHeading": "Courses",
+    "lessonsHeading": "Lessons",
+    "pagesHeading": "Pages",
+    "draftBadge": "Draft",
+    "inReviewBadge": "In review",
+    "archivedBadge": "Archived",
+    "savedHeading": "Saved searches",
+    "suggestionsHeading": "Suggestions",
+    "saveThisSearch": "Save this search",
+    "saveNameLabel": "Name for this saved search",
+    "saveNamePlaceholder": "Name this search",
+    "save": "Save",
+    "saveFailed": "Could not save this search.",
+    "searchLabel": "Search pages, courses and lessons",
+    "resultsLabel": "Results"
+  },
+  "theme": {
+    "toggle": "Theme: {mode}. Activate to change.",
+    "light": "Light",
+    "dark": "Dark",
+    "system": "System"
+  },
+  "userMenu": {
+    "profile": "Profile",
+    "settings": "Settings"
+  },
+  "notificationsInbox": {
+    "bellLabel": "Notifications",
+    "bellLabelUnread": "Notifications, {count} unread",
+    "title": "Notifications",
+    "empty": "No notifications yet",
+    "emptyHint": "Answers to your questions and new enrolments show up here.",
+    "markAllRead": "Mark all read",
+    "unreadDot": "Unread",
+    "error": "Could not load notifications",
+    "loading": "Loading notifications…"
+  },
+  "crm": {
+    "title": "Admissions",
+    "subtitle": "Enquiries from first contact to a place on a course.",
+    "loadError": "We could not load admissions just now.",
+    "noAccess": {
+      "title": "You do not have access to admissions",
+      "body": "Ask an administrator for the admissions permissions if you need them."
+    },
+    "views": "Views",
+    "view": {
+      "board": "Board",
+      "list": "List",
+      "tasks": "Follow-ups"
+    },
+    "new": "Add an enquiry",
+    "cancelNew": "Cancel",
+    "unassigned": "Unassigned",
+    "noContact": "No email address or phone number on file",
+    "columnLabel": "{stage} — {count} enquiries",
+    "emptyColumn": "Nothing here yet.",
+    "tableCaption": "Enquiries, most recently updated first",
+    "showing": "Showing {shown} of {total}",
+    "moveTo": "Move {name} to another stage",
+    "lostReason": "Why is this not proceeding?",
+    "overdueTasks": "{count, plural, one {# overdue follow-up} other {# overdue follow-ups}}",
+    "duplicates": "{count, plural, one {# possible duplicate} other {# possible duplicates}}",
+    "attribution": "Campaign: {source} / {medium} / {campaign}",
+    "empty": {
+      "title": "No enquiries match",
+      "body": "Change the filters, or add the first enquiry."
+    },
+    "noPipeline": {
+      "title": "No pipeline yet",
+      "body": "Your first enquiry creates a default pipeline. You can also set one up now."
+    },
+    "column": {
+      "name": "Name",
+      "contact": "Contact",
+      "stage": "Stage",
+      "owner": "Counsellor",
+      "source": "Source",
+      "course": "Interested in",
+      "followUp": "Next follow-up"
+    },
+    "filter": {
+      "search": "Search",
+      "stage": "Stage",
+      "owner": "Counsellor",
+      "source": "Source",
+      "status": "Status",
+      "any": "Any",
+      "apply": "Apply"
+    },
+    "source": {
+      "WALK_IN": "Walk-in",
+      "PHONE": "Phone",
+      "WEB": "Website",
+      "REFERRAL": "Referral",
+      "SOCIAL": "Social",
+      "EVENT": "Event",
+      "IMPORT": "Imported",
+      "API": "API",
+      "OTHER": "Other"
+    },
+    "stageKind": {
+      "OPEN": "Still open",
+      "WON": "Admitted",
+      "LOST": "Not proceeding"
+    },
+    "activityKind": {
+      "NOTE": "Note",
+      "CALL": "Call",
+      "EMAIL": "Email",
+      "MEETING": "Meeting",
+      "WHATSAPP": "WhatsApp",
+      "SMS": "SMS"
+    },
+    "applicationStatus": {
+      "SUBMITTED": "Submitted",
+      "UNDER_REVIEW": "Under review",
+      "ACCEPTED": "Accepted",
+      "REJECTED": "Rejected",
+      "WITHDRAWN": "Withdrawn",
+      "INVITED": "Invited to join",
+      "ENROLLED": "Enrolled"
+    },
+    "newForm": {
+      "title": "New enquiry",
+      "help": "An email address or a phone number is enough — someone has to be able to follow it up.",
+      "name": "Name",
+      "email": "Email",
+      "phone": "Phone",
+      "source": "How did they reach us?",
+      "sourceDetail": "Campaign or referrer",
+      "course": "Interested in",
+      "noCourse": "Not sure yet"
+    },
+    "lead": {
+      "notFound": {
+        "title": "That enquiry is not here",
+        "body": "It may have been deleted, or merged into another record."
+      }
+    },
+    "assign": {
+      "title": "Counsellor",
+      "help": "Who owns this enquiry. They are told when it lands with them."
+    },
+    "merge": {
+      "title": "{count, plural, one {# possible duplicate} other {# possible duplicates}}",
+      "help": "Same email address or phone number. Merging moves their calls, notes, follow-ups and applications onto this record and fills in anything this one is missing. Nothing is deleted.",
+      "action": "Merge {count} into this enquiry"
+    },
+    "tasks": {
+      "title": "Follow-ups",
+      "help": "What has not happened yet. The earliest open one becomes this enquiry’s next follow-up date.",
+      "what": "What needs doing",
+      "when": "When",
+      "who": "Who",
+      "defaultAssignee": "The counsellor who owns this enquiry",
+      "done": "Done",
+      "summary": "{overdue} overdue, {dueToday} due today.",
+      "noAccess": {
+        "title": "You do not have access to follow-ups",
+        "body": "Ask an administrator for the follow-up permissions if you need them."
+      },
+      "empty": {
+        "title": "Nothing to follow up",
+        "body": "Follow-ups you schedule on an enquiry appear here."
+      },
+      "state": {
+        "OVERDUE": "Overdue",
+        "DUE_TODAY": "Due today",
+        "UPCOMING": "Upcoming",
+        "DONE": "Done"
+      }
+    },
+    "log": {
+      "title": "Log what happened",
+      "help": "Calls, notes and meetings. Entries cannot be edited or removed afterwards — that is what makes the history worth reading.",
+      "kind": "What was it?",
+      "minutes": "Minutes",
+      "body": "Notes",
+      "action": "Add to the timeline"
+    },
+    "timeline": {
+      "title": "History",
+      "empty": "Nothing logged yet.",
+      "moved": "Moved from {from} to {to}",
+      "assigned": "Assigned to a counsellor",
+      "minutes": "{minutes} min"
+    },
+    "applications": {
+      "link": "Applications",
+      "title": "Applications",
+      "subtitle": "Admissions decisions, and the step that turns one into a place on a course.",
+      "help": "An application freezes the applicant’s name, email and phone as they applied. Correcting the enquiry later does not restate it.",
+      "create": "Take an application",
+      "pickCourse": "Which course?",
+      "noCourses": "There are no published courses to apply to yet.",
+      "submitted": "Submitted {date}",
+      "fromEnquiry": "See the enquiry",
+      "note": "Note",
+      "decide": {
+        "ACCEPTED": "Accept",
+        "REJECTED": "Reject",
+        "WITHDRAWN": "Withdrawn"
+      },
+      "enrol": "Enrol them",
+      "invite": "Invite them to join",
+      "enrolHelp": "They already have an account here, so this puts them on the course now.",
+      "inviteHelp": "They have no account yet. This emails them an invitation; come back and enrol them once they have accepted it.",
+      "empty": {
+        "title": "No applications",
+        "body": "Take an application from an enquiry to start one."
+      },
+      "documents": "Supporting documents",
+      "addDocument": "Add a document",
+      "noDocuments": "No documents have been filed for this application.",
+      "pagination": "Application pages"
+    },
+    "settings": {
+      "link": "Set up",
+      "title": "Admissions set-up",
+      "subtitle": "How the board is shaped, and who new enquiries go to.",
+      "pipeline": "Pipeline: {name}",
+      "newPipeline": "New pipeline",
+      "name": "Name",
+      "isDefault": "New enquiries land here",
+      "stageName": "Stage",
+      "stageKind": "Means",
+      "probability": "Chance %",
+      "addStage": "Add a stage",
+      "moveUp": "Move {name} earlier",
+      "moveDown": "Move {name} later",
+      "removeStage": "Remove {name}",
+      "holdsLeads": "{count, plural, one {# enquiry is} other {# enquiries are}} in this stage, so it cannot be removed.",
+      "needsOpenStage": "A pipeline needs at least one open stage for new enquiries to land in."
+    },
+    "rules": {
+      "title": "Assignment rules",
+      "help": "Tried in order; the first match wins. Each rule hands enquiries to its people in turn, so two arriving together go to two different counsellors.",
+      "name": "Name",
+      "priority": "Order",
+      "assignees": "Assign to",
+      "assigneesHelp": "In rotation.",
+      "matches": "{course} · {source}",
+      "anyCourse": "Any course",
+      "anySource": "Any source",
+      "noneLeft": "Nobody on this rule is still a member",
+      "empty": "No rules yet — new enquiries stay unassigned until somebody picks them up.",
+      "add": "Add rule"
+    },
+    "selectAll": "Select every enquiry on this page",
+    "pagination": "Enquiry pages"
+  },
+  "notificationTemplates": {
+    "learn-enrollment-created": {
+      "title": "You were enrolled in “{courseTitle}”"
+    },
+    "learn-qa-answered": {
+      "title": "Your question received an answer",
+      "body": "{excerpt}"
+    },
+    "learn-batch-assigned": {
+      "title": "You were added to batch “{batchName}” in “{courseTitle}”"
+    },
+    "learn-batch-transferred": {
+      "title": "You were moved to batch “{batchName}” in “{courseTitle}”"
+    },
+    "learn-waitlist-promoted": {
+      "title": "A seat opened up — you are now in batch “{batchName}” in “{courseTitle}”"
+    },
+    "crm-lead-assigned": {
+      "title": "A new enquiry from {leadName} was assigned to you"
+    },
+    "crm-task-assigned": {
+      "title": "Follow up with {leadName}",
+      "body": "{title}"
+    }
+  },
+  "settings": {
+    "title": "Settings",
+    "subtitle": "Your personal preferences for this institute.",
+    "loadError": "Could not load your settings",
+    "notifications": {
+      "title": "Notifications",
+      "hint": "Choose where each kind of notification reaches you. Everything is on by default.",
+      "saveError": "Could not save that preference — it has been reverted.",
+      "kinds": {
+        "learn-enrollment-created": "When you are enrolled in a course",
+        "learn-qa-answered": "When your question receives an answer",
+        "learn-batch-assigned": "When you are added to a batch",
+        "learn-batch-transferred": "When you are moved to a different batch",
+        "learn-waitlist-promoted": "When a waitlist seat opens up for you",
+        "crm-lead-assigned": "When an enquiry is assigned to you",
+        "crm-task-assigned": "When a follow-up task is assigned to you",
+        "hr-leave-requested": "When someone who reports to you requests leave",
+        "hr-leave-approved": "When your leave request is approved",
+        "hr-leave-rejected": "When your leave request is declined"
+      },
+      "channels": {
+        "IN_APP": "In-app",
+        "EMAIL": "Email"
+      },
+      "digest": {
+        "label": "Email frequency",
+        "hint": "Get each email as it happens, or one summary of everything.",
+        "frequency": {
+          "IMMEDIATE": "As it happens",
+          "DAILY": "Daily summary",
+          "WEEKLY": "Weekly summary"
+        }
+      }
+    },
+    "language": {
+      "title": "Language",
+      "hint": "Choose your country first, then the language you want to read in. This applies to the interface and to the email we send you.",
+      "country": "Country",
+      "language": "Language",
+      "save": "Save language",
+      "saved": "Language changed.",
+      "error": "Could not save your language.",
+      "partialTitle": "This translation is not finished yet.",
+      "partialBody": "Anything not yet translated will appear in English."
+    }
+  },
+  "deliveryLog": {
+    "title": "Email Deliveries",
+    "subtitle": "Every email this institute has queued, sent or failed to send.",
+    "filterLabel": "Filter by status",
+    "filterAll": "All",
+    "filterPending": "Queued",
+    "filterSent": "Sent",
+    "filterFailed": "Failed",
+    "status-PENDING": "Queued",
+    "status-SENT": "Sent",
+    "status-FAILED": "Failed",
+    "to": "To {email}",
+    "attempts": "{count, plural, =0 {not attempted} one {# attempt} other {# attempts}}",
+    "sentAt": "delivered {when}",
+    "retry": "Retry",
+    "retrying": "Retrying…",
+    "retryError": "Could not retry that delivery",
+    "empty": "No emails yet",
+    "emptyHint": "Emails queued by notifications will appear here.",
+    "emptyFiltered": "Nothing with this status.",
+    "backToDashboard": "Back to dashboard",
+    "loadMore": "Load more",
+    "loading": "Loading…",
+    "loadError": "Could not load the delivery log",
+    "noAccess": "You don't have access to the delivery log",
+    "noAccessHint": "Ask an administrator for the “See the email delivery log” permission."
+  },
+  "savedSearches": {
+    "title": "Saved searches",
+    "subtitle": "Searches you keep, and any your colleagues have shared. Sharing shares the query — results are always trimmed to what each person may see.",
+    "empty": "You have no saved searches yet.",
+    "emptyHint": "Search with ⌘K, then choose “Save this search”.",
+    "sharedBy": "{query} · shared by {name}",
+    "shared": "Shared",
+    "private": "Private",
+    "rename": "Rename",
+    "renameLabel": "New name",
+    "remove": "Delete",
+    "removeConfirm": "Delete this saved search?",
+    "save": "Save",
+    "cancel": "Cancel",
+    "saveError": "Could not update this saved search.",
+    "removeTitle": "Delete “{name}”?"
+  },
+  "roles": {
+    "title": "Roles",
+    "subtitle": "A role is a named set of permissions. Assign roles to people on their profile.",
+    "newRole": "New role",
+    "createRole": "Create role",
+    "creating": "Creating…",
+    "cancel": "Cancel",
+    "nameLabel": "Name",
+    "keyLabel": "Key",
+    "keyHint": "Used in the API and in audit records. Lower-case words separated by hyphens.",
+    "descriptionLabel": "Description",
+    "systemRole": "System",
+    "systemRoleHint": "System roles are seeded into every institute and cannot be changed or deleted. Clone one to make a version you can edit.",
+    "permissionCount": "{count, plural, =0 {no permissions} one {# permission} other {# permissions}}",
+    "holderCount": "{count, plural, =0 {nobody holds it} one {# person holds it} other {# people hold it}}",
+    "view": "View",
+    "edit": "Edit",
+    "deleteRole": "Delete the role {name}",
+    "templatesTitle": "Start from a template",
+    "templatesSubtitle": "The six shapes most institutes begin with. Each one is copied in and then yours to change.",
+    "useTemplate": "Add",
+    "empty": "No roles yet",
+    "emptyHint": "Add one of the templates below, or create a role and choose its permissions yourself.",
+    "emptyHintReadOnly": "This institute has no roles yet, and you do not have permission to create one.",
+    "searchLabel": "Filter permissions",
+    "searchPlaceholder": "course, publish, audit…",
+    "catalogTotal": "{count} permissions in the catalog",
+    "noPermissionMatch": "No permission matches “{query}”.",
+    "selectAll": "All",
+    "moduleSelected": "{selected} of {total}",
+    "sensitive": "Sensitive",
+    "saveChanges": "Save changes",
+    "saving": "Saving…",
+    "discard": "Discard",
+    "savedNotice": "Saved. Anyone holding this role picks up the change within a minute.",
+    "noChanges": "No changes",
+    "pendingDetails": "Unsaved changes to the name or description",
+    "pendingChanges": "Unsaved: {added} added, {removed} removed",
+    "holdersTitle": "{count, plural, one {# person holds this role} other {# people hold this role}}",
+    "breadcrumb": "Roles",
+    "notFound": "Role not found",
+    "notFoundHint": "It may have been deleted. Go back to the list of roles.",
+    "noAccess": "You cannot manage roles",
+    "noAccessHint": "This needs the “See roles and what they grant” permission. Ask an administrator.",
+    "loadError": "Could not load roles",
+    "saveError": "Could not save that change",
+    "backToAdmin": "Back to administration"
+  },
+  "members": {
+    "title": "People",
+    "subtitle": "Everyone who belongs to this institute. Open a person to manage what they can do.",
+    "searchLabel": "Search people",
+    "searchPlaceholder": "Name or email",
+    "search": "Search",
+    "clearSearch": "Clear search",
+    "manageAccess": "Manage access",
+    "empty": "No people yet",
+    "emptyHint": "Invite someone and they will appear here once they accept.",
+    "inviteSomeone": "Invite someone",
+    "noMatch": "Nobody matches “{query}”",
+    "noMatchHint": "Check the spelling, or clear the search to see everyone.",
+    "noAccess": "You cannot see the people directory",
+    "noAccessHint": "This needs the “See user accounts” permission. Ask an administrator.",
+    "loadError": "Could not load the directory",
+    "addEmailLabel": "Email address",
+    "addRoleLabel": "Role",
+    "addPerson": "Invite",
+    "inviting": "Inviting…",
+    "addHint": "Sends an invitation so they set their own password. Nobody else ever knows it.",
+    "invitedNote": "Invitation sent to {email}.",
+    "importCsv": "Import CSV",
+    "importing": "Importing…",
+    "importHint": "One row per person: email, role.",
+    "exportCsv": "Export CSV",
+    "importSummary": "{invited} invited, {skipped} already members, {rejected} rejected.",
+    "importRow": "Line {line} — {email}: {reason}",
+    "saveError": "That could not be saved."
+  },
+  "access": {
+    "members": "People",
+    "breadcrumb": "People",
+    "joined": "Joined {date}",
+    "rolesTitle": "Roles",
+    "rolesSubtitle": "Roles are the normal way to grant permissions. Everything below adds to or subtracts from them.",
+    "noRoles": "This person holds no roles, so they can do nothing beyond signing in.",
+    "assignRoleLabel": "Add a role",
+    "expiryLabel": "Expires (optional)",
+    "assign": "Add role",
+    "assigning": "Adding…",
+    "removeRole": "Remove the role {name}",
+    "scope": "Scope: {scope}",
+    "expires": "expires {date}",
+    "overridesTitle": "Permission exceptions",
+    "overridesSubtitle": "One permission granted or denied for this person only. A denial always wins, whatever their roles say.",
+    "noOverrides": "No exceptions. This person’s access comes entirely from their roles.",
+    "overrideKeyLabel": "Permission key",
+    "overrideKeyHint": "The exact key, as shown in the role editor.",
+    "effectLabel": "Effect",
+    "allow": "Allow",
+    "deny": "Deny",
+    "reasonLabel": "Reason (recorded in the audit log)",
+    "noReason": "No reason recorded",
+    "addOverride": "Add exception",
+    "adding": "Adding…",
+    "removeOverride": "Remove the exception for {key}",
+    "delegationsTitle": "Delegation",
+    "delegationsSubtitle": "While a delegation is active, the delegate can act with the delegator’s roles — for cover during leave.",
+    "noDelegations": "No active delegation.",
+    "lendsTo": "Lending their roles to someone else",
+    "borrowsFrom": "Acting with someone else’s roles",
+    "until": "until {date}",
+    "revokeDelegation": "End this delegation",
+    "reviewTitle": "What this adds up to",
+    "reviewSubtitle": "{count, plural, one {# permission} other {# permissions}} in effect (permission version {version}).",
+    "reviewUnavailable": "You do not have permission to review effective access.",
+    "deniesTitle": "Explicitly denied",
+    "deniesHint": "These beat every role. Remove the exception above to restore them.",
+    "showEffective": "Show all {count} effective permissions",
+    "noGrants": "No permissions at all.",
+    "notFound": "Not a member of this institute",
+    "notFoundHint": "They may have been removed. Go back to the directory.",
+    "noAccess": "You cannot see this person",
+    "noAccessHint": "This needs the “See user accounts” permission. Ask an administrator.",
+    "loadError": "Could not load this person",
+    "saveError": "That could not be saved.",
+    "profileTitle": "Person",
+    "emailFixed": "Signs in as {email}. The address belongs to their account, not to this institute.",
+    "nameLabel": "Name",
+    "save": "Save",
+    "saving": "Saving…",
+    "savedProfile": "Saved.",
+    "cancel": "Cancel",
+    "membershipStatus": "Membership: {status}.",
+    "memberStatus_ACTIVE": "active",
+    "memberStatus_SUSPENDED": "suspended",
+    "suspendMember": "Suspend membership",
+    "reactivate": "Reactivate membership",
+    "cannotChangeSelf": "You cannot suspend or remove your own membership.",
+    "sessionsTitle": "Signed-in devices",
+    "sessionsSubtitle": "Sessions in this institute only.",
+    "sessionsNone": "No active sessions.",
+    "unknownDevice": "Unknown device",
+    "sessionSeen": "{ip} · last seen {date}",
+    "revokeSession": "Sign out",
+    "revokeSessionOn": "Sign out the session on {device}",
+    "removeTitle": "Remove from this institute",
+    "removeExplain": "Ends their membership and signs them out. Their account and any other institute they belong to are untouched.",
+    "removeFromInstitute": "Remove from institute",
+    "confirmRemove": "Remove — they lose access immediately",
+    "removing": "Removing…",
+    "impersonateTitle": "View as this person",
+    "impersonateExplain": "Opens the app exactly as they see it, for one hour. Your own session ends, and everything you do is recorded against both of you.",
+    "impersonate": "View as {name}",
+    "confirmImpersonate": "Start — this signs you out of your own session",
+    "starting": "Starting…"
+  },
+  "audit": {
+    "title": "Audit log",
+    "subtitle": "Every change, in order, hash-chained so a missing or altered row is detectable.",
+    "chainValid": "Chain verified: {count, plural, one {# entry} other {# entries}} in order, none altered.",
+    "chainBroken": "Chain broken after {count} entries, at {id}. A row was altered or removed outside the application — investigate before relying on this log.",
+    "entityTypeLabel": "Type",
+    "entityIdLabel": "Record id",
+    "actorIdLabel": "Actor id",
+    "applyFilters": "Apply",
+    "clearFilters": "Clear filters",
+    "byActor": "by {id}",
+    "bySystem": "by the system",
+    "noFieldChanges": "No field-level changes were captured for this entry.",
+    "addedValue": "set to {value}",
+    "removedValue": "was {value}, now unset",
+    "ip": "IP",
+    "correlationId": "Request",
+    "hash": "Hash",
+    "impersonatedBy": "Impersonated by",
+    "noSnapshot": "No before/after snapshot was recorded.",
+    "loadMore": "Load more",
+    "loading": "Loading…",
+    "empty": "Nothing recorded yet",
+    "emptyHint": "Entries appear as soon as anyone changes something.",
+    "emptyFiltered": "No entries match those filters",
+    "emptyFilteredHint": "Try a broader filter, or clear them.",
+    "backToDashboard": "Back to dashboard",
+    "noAccess": "You cannot see the audit log",
+    "noAccessHint": "This needs the “See the audit log” permission. Ask an administrator.",
+    "loadError": "Could not load the audit log",
+    "exportCsv": "Export CSV",
+    "restorePreview": "Restore this version…",
+    "restoreIntro": "Put “{label}” back the way this entry recorded it — {count, plural, one {# field changes} other {# fields change}}.",
+    "restoreNoChange": "“{label}” already matches this entry.",
+    "restoreUndeletes": "This record is deleted. Restoring brings it back.",
+    "restoreApply": "Restore",
+    "restoreDone": "“{label}” was restored. The restore is itself recorded in this log.",
+    "restoreFailed": "Could not restore this record"
+  },
+  "institute": {
+    "title": "Institute settings",
+    "subtitle": "Name, locale, branding, domains and branches.",
+    "profileTitle": "Profile",
+    "slugFixed": "Address: {slug}. This appears in URLs and cannot be changed.",
+    "nameLabel": "Institute name",
+    "localeLabel": "Locale",
+    "timezoneLabel": "Time zone",
+    "currencyLabel": "Currency",
+    "save": "Save",
+    "saving": "Saving…",
+    "savedProfile": "Profile saved.",
+    "savedBranding": "Branding saved. Everyone sees it on their next page load.",
+    "brandingTitle": "Branding",
+    "brandingSubtitle": "Applied at runtime for every user of this institute — there is no separate build.",
+    "brandColorLabel": "Brand colour",
+    "brandColorHex": "Brand colour hex value",
+    "accentColorLabel": "Accent colour",
+    "accentColorHex": "Accent colour hex value",
+    "radiusLabel": "Corner radius ({value}px)",
+    "logoUrlLabel": "Logo URL",
+    "logoUrlHint": "A link to an image. There is no upload here yet, so this is deliberately a URL rather than a file picker.",
+    "loginCopyLabel": "Sign-in page message",
+    "domainsTitle": "Custom domains",
+    "domainsSubtitle": "Serve this institute from your own hostname.",
+    "hostLabel": "Hostname",
+    "addDomain": "Add domain",
+    "primary": "Primary",
+    "verified": "verified",
+    "pendingVerification": "pending verification",
+    "noDomains": "No custom domain. The institute is reachable at its default address.",
+    "removeDomain": "Remove the domain {host}",
+    "branchesTitle": "Branches",
+    "branchesSubtitle": "Campuses or centres. Branches can scope a role assignment.",
+    "branchNameLabel": "Branch name",
+    "branchCodeLabel": "Code",
+    "addBranch": "Add branch",
+    "noBranches": "No branches. Everything belongs directly to the institute.",
+    "removeBranch": "Remove the branch {name}",
+    "noAccess": "You cannot see institute settings",
+    "noAccessHint": "This needs the “See institute settings” permission. Ask an administrator.",
+    "loadError": "Could not load institute settings",
+    "saveError": "Could not save that change",
+    "regionalTitle": "Regional settings",
+    "regionalSubtitle": "How dates, numbers and prices are formatted across the institute.",
+    "academicYearLabel": "Academic year starts in",
+    "academicYearHint": "Used to group reports and results into an academic year.",
+    "savedRegional": "Regional settings saved.",
+    "usageTitle": "Plan usage",
+    "usageSubtitle": "You are on the {plan} plan.",
+    "usageSeats": "People",
+    "usageCourses": "Courses",
+    "usageStorage": "Stored files",
+    "usageAiTokens": "AI tokens this month",
+    "usageOf": "{used} of {limit}",
+    "usageUnlimited": "{used} — no limit",
+    "usageExceeded": "Over the plan limit. Existing content still works; adding more is blocked until the plan changes.",
+    "lifecycleTitle": "Institute status",
+    "lifecycleStatus": "Currently {status}.",
+    "lifecycleReason": "Reason: {reason}",
+    "lifecycleReasonLabel": "Why is this changing?",
+    "lifecycleReasonHint": "Shown to support so anyone can answer why access was removed.",
+    "lifecycleSuspend": "Suspend institute",
+    "lifecycleArchive": "Archive institute",
+    "lifecycleConfirmSuspend": "Suspend — everyone will be signed out",
+    "lifecycleConfirmArchive": "Archive — everyone will be signed out",
+    "lifecycleResume": "Reactivate institute",
+    "savedStatus": "Institute status updated.",
+    "cancel": "Cancel",
+    "status_TRIAL": "on trial",
+    "status_ACTIVE": "active",
+    "status_SUSPENDED": "suspended",
+    "status_ARCHIVED": "archived"
+  },
+  "invitations": {
+    "title": "Invitations",
+    "subtitle": "Invite someone by email. They choose their own password when they accept.",
+    "emailLabel": "Email address",
+    "roleLabel": "Role",
+    "send": "Send invitation",
+    "sending": "Sending…",
+    "sent": "Invitation sent to {email}.",
+    "sentHint": "The link below is the same one in the email — copy it if mail is not configured or the address bounces. It works once and expires in seven days.",
+    "expires": "expires {date}",
+    "revoke": "Withdraw the invitation to {email}",
+    "empty": "No pending invitations",
+    "emptyHint": "Invite someone above and they will appear here until they accept.",
+    "emptyHintReadOnly": "Nothing outstanding.",
+    "backToMembers": "See who is already here",
+    "noAccess": "You cannot see invitations",
+    "noAccessHint": "This needs the “See pending invitations” permission. Ask an administrator.",
+    "loadError": "Could not load invitations",
+    "saveError": "Could not do that"
+  },
+  "security": {
+    "title": "Security",
+    "subtitle": "Your password, your second factor, and the devices signed in as you.",
+    "passwordTitle": "Password",
+    "passwordHint": "Changing it signs out your other devices. This one stays signed in.",
+    "currentPassword": "Current password",
+    "newPassword": "New password",
+    "confirmPassword": "Confirm new password",
+    "minLength": "At least {min} characters.",
+    "changePassword": "Change password",
+    "passwordChanged": "Password changed. Your other devices have been signed out.",
+    "passwordsDoNotMatch": "Those passwords do not match",
+    "mfaTitle": "Two-step verification",
+    "mfaOn": "On. Signing in asks for a code from your authenticator app.",
+    "mfaOff": "Off. Anyone with your password can sign in as you.",
+    "mfaEnable": "Turn on",
+    "mfaDisable": "Turn off",
+    "mfaConfirm": "Confirm",
+    "mfaSecretLabel": "Add this key to your authenticator app",
+    "mfaSecretHint": "Type it into any authenticator app (there is no QR code — a typed key enrols just as well).",
+    "mfaCodeLabel": "Enter the 6-digit code it shows",
+    "recoveryCodesTitle": "Recovery codes",
+    "recoveryCodesHint": "Save these now — they are stored hashed, so this is the only time they can be shown. Each works once if you lose your authenticator.",
+    "sessionsTitle": "Signed-in devices",
+    "sessionsSubtitle": "End a session you do not recognise.",
+    "thisDevice": "This device",
+    "unknownDevice": "Unknown device",
+    "unknownIp": "Unknown location",
+    "lastSeen": "last active {date}",
+    "revokeSession": "Sign this device out",
+    "signOutEverywhere": "Sign out everywhere",
+    "cancel": "Cancel",
+    "saving": "Working…",
+    "saveError": "Could not do that",
+    "sessionsCapped": "Showing the 50 most recently active."
+  },
+  "planned": {
+    "genericTitle": "Not built yet",
+    "genericDescription": "This module is specified in the docs but has not been built. Nothing here is simulated.",
+    "students": {
+      "title": "Student profiles",
+      "description": "Richer profiles than the directory: guardians, documents, history. Everyone who belongs to this institute is listed under People today."
+    },
+    "teachers": {
+      "title": "Teacher profiles",
+      "description": "Qualifications, load and availability. Everyone who belongs to this institute is listed under People today."
+    },
+    "crm": {
+      "title": "CRM & admissions",
+      "description": "Leads, enquiries and the admissions pipeline. Specified in docs/02-SRS.md; nothing is simulated here."
+    },
+    "interviews": {
+      "title": "Interviews",
+      "description": "Panels, scheduling and scorecards. Specified in docs/02-SRS.md; nothing is simulated here."
+    },
+    "placements": {
+      "title": "Placements",
+      "description": "Jobs, applications and outcomes. Specified in docs/02-SRS.md; nothing is simulated here."
+    },
+    "reports": {
+      "title": "Reports",
+      "description": "Dashboards and the report builder. Course progress analytics are available today on each course."
+    },
+    "webhooks": {
+      "title": "Webhooks",
+      "description": "Outbound event delivery with signatures and retries. The email outbox under Deliveries is the same pattern for notifications."
+    }
+  },
+  "batchesIndex": {
+    "title": "Batches live on the course",
+    "description": "A batch is a section of one course, so it is managed there — open a course to add batches, timetables, transfers and waitlists. A cross-course timetable arrives with live classes.",
+    "goToCourses": "Go to courses",
+    "goToLearn": "My courses"
+  },
+  "compliance": {
+    "title": "Compliance",
+    "subtitle": "Retention, legal holds and data-subject requests. Holds override everything below them.",
+    "saveError": "That could not be saved.",
+    "saving": "Saving…",
+    "save": "Save",
+    "cancel": "Cancel",
+    "close": "Close",
+    "noAccess": "You cannot see compliance settings",
+    "noAccessHint": "Ask an administrator for the compliance permission if you need it.",
+    "loadError": "Compliance settings could not be loaded.",
+    "holdsTitle": "Legal holds",
+    "holdsSubtitle": "A hold prevents deletion — by a retention policy or by an erasure request — until it is released.",
+    "holdsNone": "No holds are in place. Retention and erasure will proceed normally.",
+    "holdTenantWide": "Whole institute",
+    "holdScoped": "{type} only",
+    "placedOn": "Placed {date}",
+    "holdReasonLabel": "Why is this data being held?",
+    "holdReasonHint": "A hold with no stated reason cannot be safely released later.",
+    "holdEntityTypeLabel": "Entity type (optional)",
+    "holdEntityIdLabel": "Entity id (optional)",
+    "holdScopeHint": "Leave both blank to hold the whole institute.",
+    "placeHold": "Place hold",
+    "releaseHold": "Release",
+    "releaseReasonLabel": "Why is it being released?",
+    "confirmRelease": "Confirm release",
+    "retentionTitle": "Retention",
+    "retentionSubtitle": "Data older than the window is deleted when retention runs. Nothing is hidden — the log always shows what it still holds.",
+    "subject_AUDIT_LOG": "Audit log entries",
+    "subject_SESSION": "Expired sessions",
+    "subject_NOTIFICATION": "Notifications",
+    "subject_NOTIFICATION_DELIVERY": "Email delivery records",
+    "keptForDays": "kept {days} days",
+    "keptForever": "kept indefinitely",
+    "noPolicy": "No policy set.",
+    "neverRun": "Configured, but retention has not run yet.",
+    "lastRun": "Last run {date} — deleted {count}.",
+    "daysLabel": "Days",
+    "removePolicy": "Remove",
+    "applyNow": "Run retention now",
+    "applying": "Running…",
+    "applyHint": "Deletes data older than each window. Refused while a whole-institute hold is open.",
+    "applyResult": "Retention ran and deleted {count} row(s).",
+    "dsrTitle": "Data-subject requests",
+    "dsrSubtitle": "Access requests produce a document to review. Erasure is approved first, then carried out as a separate step.",
+    "dsrNoneTitle": "No requests",
+    "dsrNoneBody": "Raise one when a member asks for their data or asks to be erased.",
+    "dsrKindLabel": "Kind",
+    "dsrEmailLabel": "Member email",
+    "dsrNotesLabel": "Notes (optional)",
+    "raiseRequest": "Raise request",
+    "kind_ACCESS": "Access",
+    "kind_ERASURE": "Erasure",
+    "status_PENDING": "Awaiting decision",
+    "status_APPROVED": "Approved",
+    "status_REJECTED": "Rejected",
+    "status_COMPLETED": "Completed",
+    "status_FAILED": "Failed",
+    "raisedOn": "Raised {date}",
+    "decideNotesLabel": "Decision note",
+    "decideNotesHint": "Recorded either way — approvals note the basis, rejections note the grounds.",
+    "approve": "Approve",
+    "approveErasure": "Approve (does not erase yet)",
+    "reject": "Reject",
+    "buildExport": "Build export",
+    "exporting": "Building…",
+    "eraseNow": "Erase now — this cannot be undone",
+    "erasing": "Erasing…",
+    "exportTitle": "Export for {email}",
+    "exportName": "Name",
+    "exportMemberships": "Memberships",
+    "exportEnrollments": "Enrolments",
+    "exportNotes": "Notes",
+    "exportQuestions": "Questions",
+    "exportOmittedTitle": "Deliberately not included",
+    "exportRaw": "Full document"
+  },
+  "impersonation": {
+    "viewingAs": "You are viewing as {name}.",
+    "recorded": "Every action is recorded against both of you.",
+    "stopAndSignOut": "Stop and sign out",
+    "stopping": "Signing out…"
+  },
+  "questionBanks": {
+    "title": "Question banks",
+    "subtitle": "Questions live in banks; papers pick from them.",
+    "create": "New bank",
+    "addQuestion": "Add question",
+    "saved": "Question bank saved",
+    "breadcrumb": "Breadcrumb",
+    "backToBanks": "Back to question banks",
+    "loadError": "Could not load question banks.",
+    "noAccess": {
+      "title": "No question-bank access",
+      "body": "Your account cannot see question banks. Ask an administrator."
+    },
+    "empty": {
+      "title": "No question banks yet",
+      "body": "Create a bank to start writing questions.",
+      "noQuestions": "No questions yet",
+      "addFirst": "Add the first question to this bank.",
+      "filtered": "No question matches those filters."
+    },
+    "questionCount": "{count, plural, =0 {No questions} one {# question} other {# questions}}",
+    "correctAnswer": "Correct answer",
+    "marksLabel": "{marks} marks",
+    "negativeLabel": "−{marks} if wrong",
+    "acceptedAnswers": "Accepted: {answers}",
+    "numericAnswerLabel": "Answer {value} (± {tolerance})",
+    "pageOf": "Page {page} of {pages}",
+    "trueLabel": "True",
+    "falseLabel": "False",
+    "type": {
+      "MCQ": "Multiple choice",
+      "MSQ": "Multiple select",
+      "TRUE_FALSE": "True / false",
+      "NUMERIC": "Numeric",
+      "SHORT_ANSWER": "Short answer",
+      "ESSAY": "Essay",
+      "ORDERING": "Put in order",
+      "MATCH": "Match the pairs",
+      "FILL_BLANK": "Fill in the blanks"
+    },
+    "difficulty": {
+      "EASY": "Easy",
+      "MEDIUM": "Medium",
+      "HARD": "Hard"
+    },
+    "filters": {
+      "label": "Filter questions",
+      "search": "Search",
+      "type": "Type",
+      "anyType": "Any type",
+      "difficulty": "Difficulty",
+      "anyDifficulty": "Any difficulty",
+      "apply": "Apply",
+      "clear": "Clear filters"
+    },
+    "delete": {
+      "action": "Delete",
+      "confirm": "Delete this bank and its {count, plural, =0 {questions} one {# question} other {# questions}}?",
+      "confirmQuestion": "Delete this question?",
+      "questionBody": "Papers already published keep the copy they were built with. Draft papers using it lose the question."
+    },
+    "form": {
+      "createTitle": "New question bank",
+      "editTitle": "Edit question bank",
+      "name": "Name",
+      "nameTooShort": "Give the bank a name of at least 2 characters.",
+      "description": "Description",
+      "descriptionHint": "Optional. What this bank covers, for whoever picks questions from it.",
+      "newQuestion": "New question",
+      "editQuestion": "Edit question",
+      "stem": "Question",
+      "type": "Type",
+      "difficulty": "Difficulty",
+      "marks": "Marks",
+      "negativeMarks": "Negative marks",
+      "options": "Options",
+      "optionsHintSingle": "Tick the one correct option.",
+      "optionsHintMulti": "Tick every correct option.",
+      "optionText": "Option {position}",
+      "markCorrect": "Option {position} is correct",
+      "removeOption": "Remove option {position}",
+      "addOption": "Add option",
+      "numericAnswer": "Expected value",
+      "numericTolerance": "Tolerance",
+      "acceptedAnswers": "Accepted answers",
+      "acceptedAnswersHint": "One per line. Matched ignoring case.",
+      "tags": "Tags",
+      "tagsHint": "Comma-separated, e.g. algebra, quadratics",
+      "solution": "Solution or explanation",
+      "items": "Items, in the correct order",
+      "itemsHint": "Enter them in the right sequence. The candidate sees them shuffled and puts them back.",
+      "itemText": "Item {position}",
+      "addItem": "Add an item",
+      "pairs": "Pairs",
+      "pairsHint": "Left and right of each pair. The candidate sees the right-hand items shuffled.",
+      "pairLeft": "Left of pair {position}",
+      "pairRight": "Right of pair {position}",
+      "addPair": "Add a pair",
+      "blanks": "Accepted answers",
+      "blanksHint": "Mark each gap in the question with {{1}}, {{2}} and so on. Add a row per accepted answer — several rows on the same gap are alternatives.",
+      "noBlanks": "The question has no gaps yet. Add {{1}} where the first one goes.",
+      "gap": "Gap {n}",
+      "blankFor": "Gap for answer {position}",
+      "blankAnswer": "Accepted answer {position}",
+      "addAcceptedAnswer": "Add an accepted answer"
+    },
+    "marksWorth": "{marks} marks",
+    "suggest": {
+      "title": "Suggested questions",
+      "help": "Describe a topic and get a draft set. Nothing is added to the bank until you add it — review every question before you do.",
+      "action": "Suggest questions",
+      "generate": "Suggest",
+      "topic": "Topic",
+      "level": "Level",
+      "levels": {
+        "BEGINNER": "Beginner",
+        "INTERMEDIATE": "Intermediate",
+        "ADVANCED": "Advanced"
+      },
+      "count": "How many",
+      "marks": "Marks each",
+      "difficulty": "Difficulty",
+      "anyDifficulty": "Mixed",
+      "types": "Question types",
+      "typesHelp": "Leave all unticked to let the model mix them. Essays are never suggested — the engine cannot mark one.",
+      "notes": "Notes (syllabus points, what to avoid)",
+      "provenance": "Written by {model} · {source}",
+      "cached": "from a previous identical request, no tokens spent",
+      "fresh": "generated just now",
+      "discarded": "{count, plural, one {# suggestion was dropped because it could not be marked} other {# suggestions were dropped because they could not be marked}}. Read the rest closely.",
+      "add": "Add to bank",
+      "added": "Added",
+      "accepts": "Accepts: {answers}",
+      "numeric": "Answer {answer} (± {tolerance})",
+      "budgetWarning": "This institute has used most of its AI allowance for the month."
+    },
+    "pagination": "Question pages"
+  },
+  "assessments": {
+    "title": "Assessments",
+    "subtitle": "Papers built from your question banks, and the rules they are sat under.",
+    "create": "New assessment",
+    "backToList": "Back to assessments",
+    "loadError": "Could not load assessments.",
+    "unknownCourse": "Course unavailable",
+    "publish": "Publish",
+    "frozen": "This assessment is published, so its questions and rules are fixed — an attempt is scored against the paper it was sat on. You can still extend the closing time and set it for more batches.",
+    "publishBlocked": "Not ready to publish: {reason}",
+    "pageOf": "Page {page} of {pages} · {total} in total",
+    "noAccess": {
+      "title": "No assessment access",
+      "body": "Your account cannot see assessments. Ask an administrator."
+    },
+    "close": {
+      "action": "Close",
+      "confirm": "Close this assessment? Learners will no longer be able to sit it.",
+      "title": "Close “{title}”?"
+    },
+    "status": {
+      "DRAFT": "Draft",
+      "PUBLISHED": "Published",
+      "CLOSED": "Closed"
+    },
+    "type": {
+      "PRACTICE": "Practice",
+      "GRADED": "Graded",
+      "MOCK": "Mock test",
+      "MIDTERM": "Midterm",
+      "FINAL": "Final",
+      "SURVEY": "Survey"
+    },
+    "scoring": {
+      "BEST": "Best attempt",
+      "LAST": "Last attempt",
+      "AVERAGE": "Average of attempts"
+    },
+    "summary": {
+      "questions": "{count, plural, =0 {No questions} one {# question} other {# questions}}",
+      "marks": "{marks} marks",
+      "minutes": "{minutes} min",
+      "untimed": "Untimed"
+    },
+    "filters": {
+      "label": "Filter assessments",
+      "search": "Search",
+      "status": "Status",
+      "type": "Type",
+      "any": "Any",
+      "apply": "Apply",
+      "clear": "Clear filters"
+    },
+    "empty": {
+      "title": "No assessments yet",
+      "body": "Create a paper, add sections and pick questions from a bank.",
+      "filteredTitle": "No assessment matches those filters",
+      "filteredBody": "Try a different status, type or search term."
+    },
+    "form": {
+      "createTitle": "New assessment",
+      "name": "Title",
+      "course": "Course",
+      "type": "Type",
+      "noCourses": "You have no courses to attach an assessment to. Create a course first."
+    },
+    "rules": {
+      "heading": "Rules",
+      "timeLimit": "Time limit (minutes)",
+      "untimed": "Untimed",
+      "attempts": "Attempts allowed",
+      "unlimited": "Unlimited",
+      "scoringPolicy": "Which attempt counts",
+      "passPercent": "Passing score (%)",
+      "noPassMark": "No pass mark",
+      "opensAt": "Opens at",
+      "closesAt": "Closes at",
+      "negativeMarking": "Deduct marks for wrong answers",
+      "shuffleQuestions": "Shuffle questions per attempt",
+      "shuffleOptions": "Shuffle options per attempt",
+      "navigationLocked": "Lock navigation (no going back)",
+      "accessCode": "Access code",
+      "accessCodeNone": "No code needed",
+      "accessCodeHint": "Candidates must type this to start. Shown here so you can read it out; learners never see it until you tell them. Can still be set or changed after publishing."
+    },
+    "sections": {
+      "heading": "Sections",
+      "add": "Add section",
+      "namePrompt": "Name this section",
+      "delete": "Delete section",
+      "deleteConfirm": "Delete the section “{title}” and take its questions off this paper?",
+      "empty": {
+        "title": "No sections yet",
+        "body": "A paper is made of sections; each holds the questions you pick from a bank."
+      },
+      "deleteBody": "{count, plural, =0 {The section has no questions on it.} one {Its # question goes back to its bank — it is not deleted there.} other {Its # questions go back to their banks — they are not deleted there.}}",
+      "nameHint": "Learners see this above the questions it holds — “Section A”, or the topic."
+    },
+    "questions": {
+      "add": "Add question",
+      "addThis": "Add",
+      "alreadyOn": "Already added",
+      "remove": "Take off this paper",
+      "moveUp": "Move up",
+      "moveDown": "Move down",
+      "empty": "No questions in this section yet.",
+      "overridden": "Marks overridden for this paper",
+      "pickTitle": "Pick a question",
+      "bank": "Question bank",
+      "search": "Search",
+      "searchHint": "Search a bank to see its questions.",
+      "noResults": "No question matches that search.",
+      "noBanks": "You cannot see any question bank, so there is nothing to pick from.",
+      "truncated": "Showing the first {shown} of {total} matches. Narrow the search to see the rest."
+    },
+    "targets": {
+      "heading": "Set for",
+      "help": "Choose the batches this assessment is set for. A published paper with no batch is visible to staff only.",
+      "none": "This course has no batches yet."
+    },
+    "marking": "Marking",
+    "register": "Who sat it",
+    "blueprint": {
+      "action": "Fill from bank",
+      "title": "Fill “{section}” from the bank",
+      "hint": "Picks questions at random from those that match. They land on the paper as ordinary questions — you can see exactly what was drawn and swap any of them.",
+      "count": "How many",
+      "difficulty": "Difficulty",
+      "type": "Question type",
+      "any": "Any",
+      "anyBank": "Every bank",
+      "tags": "Tags",
+      "tagsHint": "Comma-separated. A question must carry all of them.",
+      "added": "Added {added} questions.",
+      "shortfall": "Added {added} of the {requested} you asked for — only {available} matching questions were left to draw from.",
+      "failed": "Could not fill this section"
+    },
+    "itemAnalysis": "Item analysis",
+    "pagination": "Assessment pages",
+    "total": "{total} in total"
+  },
+  "myAssessments": {
+    "title": "My assessments",
+    "subtitle": "The papers set for you, and how long you have.",
+    "loadError": "Could not load your assessments.",
+    "noAccess": {
+      "title": "No assessments",
+      "body": "Your account cannot sit assessments. Ask your teacher."
+    },
+    "start": "Start",
+    "resume": "Resume",
+    "startFailed": "Could not start this assessment.",
+    "questions": "{count, plural, =0 {No questions} one {# question} other {# questions}}",
+    "marks": "{marks} marks",
+    "minutes": "{minutes} min",
+    "untimed": "No time limit",
+    "attemptsUsed": "Attempt {used} of {allowed}",
+    "attemptsUnlimited": "{used} attempts so far · unlimited",
+    "blocked": {
+      "NOT_OPEN_YET": "This assessment has not opened yet.",
+      "CLOSED": "This assessment has closed.",
+      "NO_ATTEMPTS_LEFT": "You have used all your attempts.",
+      "NOT_TARGETED": "This assessment has not been set for your batch."
+    },
+    "empty": {
+      "title": "Nothing to sit yet",
+      "body": "Assessments set for your batch will appear here.",
+      "action": "Go to my courses"
+    },
+    "accessCodeLabel": "Access code",
+    "accessCodeHint": "Your invigilator will give you this."
+  },
+  "attempt": {
+    "loadError": "Could not load this attempt.",
+    "noAccess": {
+      "title": "Not your attempt",
+      "body": "This attempt belongs to someone else."
+    },
+    "attemptNo": "Attempt {no}",
+    "marks": "{marks} marks",
+    "negative": "−{marks} if wrong",
+    "untimed": "No time limit",
+    "saving": "Saving…",
+    "savedAt": "Saved at {time}",
+    "notSaved": "Not saved yet",
+    "saveFailed": "Could not save your answers. Retrying…",
+    "palette": "Questions",
+    "paletteItem": "Question {no}, {state}",
+    "state": {
+      "answered": "answered",
+      "review": "marked for review",
+      "blank": "not answered"
+    },
+    "questionNo": "Question {no} of {total}",
+    "chooseAnswer": "Choose your answer",
+    "yourAnswer": "Your answer",
+    "markForReview": "Mark for review",
+    "previous": "Previous",
+    "next": "Next",
+    "submit": {
+      "action": "Submit",
+      "confirm": "{unanswered, plural, =0 {Every question is answered.} one {# question is still unanswered.} other {# questions are still unanswered.}} You cannot change your answers afterwards.",
+      "keepWorking": "Keep working",
+      "unansweredHeading": "Still unanswered — go back to any of these:",
+      "goToQuestion": "Go to question {number}"
+    },
+    "submitted": {
+      "title": "Attempt submitted",
+      "autoTitle": "Time is up — your attempt was submitted",
+      "body": "You answered {answered} of {total} questions.",
+      "resultsPending": "Your score will appear once this paper has been marked.",
+      "back": "Back to my assessments",
+      "seeResult": "See my result"
+    },
+    "sectionRemaining": "{clock} left in this section",
+    "sectionOver": "Time is up for “{section}”. Its answers can no longer change; the rest of the paper continues.",
+    "integrityNotice": "While this paper is open your browser reports when the window loses focus and when text is pasted. It is shown to whoever marks your paper as background, never used to end your sitting or change your mark automatically.",
+    "putInOrder": "Put these in the right order",
+    "moveUp": "Move {item} up",
+    "moveDown": "Move {item} down",
+    "matchPairs": "Match each item with its pair",
+    "choosePair": "Choose…",
+    "fillTheGaps": "Fill in the gaps",
+    "gap": "Gap {n}"
+  },
+  "marking": {
+    "title": "Marking queue",
+    "backToPaper": "Back to the assessment",
+    "loadError": "Could not load the marking queue.",
+    "noAccess": {
+      "title": "No marking access",
+      "body": "Your account cannot mark this assessment."
+    },
+    "release": "Release results",
+    "releaseFailed": "Could not release results.",
+    "released": "{released, plural, =0 {Nothing new to release.} one {# result released.} other {# results released.}} {pending, plural, =0 {} one {# attempt is still waiting to be marked.} other {# attempts are still waiting to be marked.}}",
+    "empty": {
+      "title": "Nothing waiting to be marked",
+      "body": "Objective questions are marked when a paper is handed in. Only essays wait for a person."
+    },
+    "attemptNo": "Attempt {no}",
+    "pending": "{count, plural, one {# question to mark} other {# questions to mark}}",
+    "mark": "Mark",
+    "markingAttempt": "Marking attempt {no}",
+    "soFar": "{score} of {total} marks so far",
+    "nothingPending": "Every question on this attempt has been marked.",
+    "worth": "Worth {marks} marks",
+    "noAnswer": "Nothing was written for this question.",
+    "awarded": "Marks",
+    "feedback": "Feedback",
+    "saveMarks": "Save marks"
+  },
+  "result": {
+    "back": "Back to my assessments",
+    "loadError": "Could not load this result.",
+    "notReleased": {
+      "title": "Results not released yet",
+      "body": "Your paper has been received. The result appears here once your institute releases it."
+    },
+    "attemptNo": "Attempt {no}",
+    "percent": "{percent}% of the paper",
+    "passed": "Passed — the pass mark is {passPercent}%",
+    "failed": "Below the pass mark of {passPercent}%",
+    "breakdown": "Question by question",
+    "feedback": "Feedback: {feedback}",
+    "unanswered": "Not answered"
+  },
+  "assignments": {
+    "title": "Assignments",
+    "subtitle": "Work set on a course, handed in and marked.",
+    "create": "New assignment",
+    "backToList": "Back to assignments",
+    "loadError": "Could not load assignments.",
+    "noAccess": {
+      "title": "No assignment access",
+      "body": "Your account cannot see assignments. Ask an administrator."
+    },
+    "publish": "Publish",
+    "close": "Close",
+    "outOf": "Out of {marks} marks",
+    "dueOn": "Due {date}",
+    "noDeadline": "No deadline",
+    "gradedOf": "{graded} of {total} marked",
+    "status": {
+      "DRAFT": "Draft",
+      "PUBLISHED": "Open",
+      "CLOSED": "Closed"
+    },
+    "submissionStatus": {
+      "SUBMITTED": "Waiting to be marked",
+      "GRADED": "Marked",
+      "RETURNED": "Returned for revision"
+    },
+    "type": {
+      "ASSIGNMENT": "Assignment",
+      "PROJECT": "Project",
+      "LAB": "Lab",
+      "CASE_STUDY": "Case study",
+      "HOMEWORK": "Homework"
+    },
+    "policy": {
+      "BLOCKED": "No submissions after the deadline",
+      "PENALISED": "Late work loses marks per day",
+      "ALLOWED": "Late work accepted in full"
+    },
+    "filters": {
+      "label": "Filter assignments",
+      "search": "Search",
+      "status": "Status",
+      "any": "Any",
+      "apply": "Apply",
+      "clear": "Clear filters"
+    },
+    "empty": {
+      "title": "No assignments yet",
+      "body": "Set a piece of work, give it a deadline, and publish it to the course.",
+      "filteredTitle": "No assignment matches those filters",
+      "filteredBody": "Try a different status or search term."
+    },
+    "form": {
+      "createTitle": "New assignment",
+      "name": "Title",
+      "course": "Course",
+      "type": "Type",
+      "maxMarks": "Out of",
+      "noCourses": "You have no courses to set work on. Create a course first.",
+      "submissionKind": "Hand-in"
+    },
+    "rules": {
+      "heading": "Rules",
+      "dueAt": "Due",
+      "latePolicy": "Late work",
+      "penaltyPerDay": "Penalty per day (%)",
+      "maxMarks": "Out of",
+      "allowResubmission": "Allow a learner to replace their work before it is marked"
+    },
+    "submissions": {
+      "heading": "{count, plural, =0 {Submissions} one {# submission} other {# submissions}}",
+      "empty": "Nothing has been handed in yet.",
+      "submittedAt": "Handed in {date}",
+      "late": "{days, plural, one {# day late} other {# days late}}",
+      "awarded": "Marked {awarded} of {max} · counts as {final}",
+      "penalty": "{percent}% deducted for lateness",
+      "mark": "Mark (of {max})",
+      "feedback": "Feedback",
+      "save": "Save mark",
+      "return": "Return for revision",
+      "rubricTotal": "Total so far: {total} of {max}"
+    },
+    "rubric": {
+      "heading": "Rubric",
+      "hint": "The lines the work is judged on. Once there is a rubric the assignment is out of their total, and markers award each line rather than typing an overall mark.",
+      "none": "No rubric — this assignment is marked out of one total.",
+      "criterion": "Criterion {no}",
+      "outOf": "Out of",
+      "add": "Add a criterion",
+      "remove": "Remove",
+      "total": "Total: {total}"
+    },
+    "files": "Files handed in",
+    "noFiles": "No files.",
+    "kind": {
+      "TEXT": "Written in the box",
+      "URL": "A link",
+      "FILE": "An uploaded file"
+    },
+    "pagination": "Assignment pages"
+  },
+  "myAssignments": {
+    "title": "My assignments",
+    "subtitle": "What is set for you, what you handed in, and what it earned.",
+    "loadError": "Could not load your assignments.",
+    "noAccess": {
+      "title": "No assignments",
+      "body": "Your account cannot hand in work. Ask your teacher."
+    },
+    "outOf": "Out of {marks} marks",
+    "dueOn": "Due {date}",
+    "noDeadline": "No deadline",
+    "penalty": "Late work loses {percent}% a day",
+    "handedIn": "Handed in {date}",
+    "late": "{days, plural, one {# day late} other {# days late}}",
+    "marked": "Marked {final} of {max}",
+    "deducted": "{percent}% deducted for lateness",
+    "awaitingMark": "Waiting to be marked.",
+    "feedback": "Feedback: {feedback}",
+    "yourWork": "Your work",
+    "yourLink": "Link to your work",
+    "submit": "Hand in",
+    "resubmit": "Replace my submission",
+    "empty": {
+      "title": "Nothing set yet",
+      "body": "Assignments on your courses will appear here.",
+      "action": "Go to my courses"
+    },
+    "yourFiles": "Your files",
+    "addFile": "Upload your work",
+    "fileHint": "Uploading a file hands the work in. You can add more files, or remove one, until it is marked.",
+    "noFiles": "You have not uploaded anything yet."
+  },
+  "live": {
+    "title": "Live classes",
+    "subtitleStaff": "Scheduled classes, and who attended.",
+    "subtitleLearner": "Your classes. The join button opens when the class does.",
+    "loadError": "Could not load live classes.",
+    "noAccess": {
+      "title": "No live classes",
+      "body": "Your account cannot see live classes. Ask an administrator."
+    },
+    "schedule": "Schedule a class",
+    "register": "Register",
+    "loadRegister": "Show the register",
+    "noLearners": "Nobody is enrolled for this class yet.",
+    "cancel": "Cancel",
+    "cancelConfirm": "Cancel this class? Learners will no longer be able to join it.",
+    "join": "Join",
+    "wholeCourse": "Whole course",
+    "attended": "{present} of {marked} marked present",
+    "joinedAt": "Joined at {time}",
+    "neverJoined": "Did not follow the link",
+    "yourAttendance": "Marked {status}",
+    "status": {
+      "SCHEDULED": "Scheduled",
+      "CANCELLED": "Cancelled",
+      "ENDED": "Ended"
+    },
+    "attendance": {
+      "PRESENT": "Present",
+      "LATE": "Late",
+      "ABSENT": "Absent",
+      "EXCUSED": "Excused"
+    },
+    "empty": {
+      "staffTitle": "No classes scheduled",
+      "staffBody": "Schedule a class with the meeting link your institute already uses.",
+      "learnerTitle": "No classes yet",
+      "learnerBody": "Classes on your courses will appear here.",
+      "action": "Go to my courses"
+    },
+    "form": {
+      "title": "Schedule a class",
+      "name": "Title",
+      "course": "Course",
+      "joinUrl": "Meeting link",
+      "joinUrlHint": "Paste the link from the tool you already use. Learners see it only when the class opens.",
+      "startsAt": "Starts",
+      "endsAt": "Ends",
+      "noCourses": "You have no courses to schedule a class on. Create a course first.",
+      "room": "Room",
+      "roomHint": "A label, not a booking. Two classes with the same room name at the same time are flagged as a clash.",
+      "repeat": "Repeats",
+      "repeatNever": "Does not repeat",
+      "repeatDaily": "Every day",
+      "repeatWeekly": "Every week",
+      "repeatCount": "How many classes",
+      "repeatHint": "Including this one. Each keeps the same time of day and length.",
+      "ignoreConflicts": "Schedule anyway. Somebody or somewhere is double-booked, and you are choosing to do it."
+    },
+    "checkIn": {
+      "label": "Code",
+      "action": "Check in",
+      "done": "You are marked on the register.",
+      "staffHelp": "Open self check-in and put this code on the screen. Learners in the class type it to mark themselves present; anyone arriving more than five minutes in is marked late.",
+      "open": "Open check-in",
+      "close": "Close check-in",
+      "opened": "Self check-in is open with the code {code}."
+    },
+    "regularize": {
+      "action": "Ask for a correction",
+      "reason": "Why should this be corrected?",
+      "done": "Your request has been sent to your teacher."
+    },
+    "hostedBy": "with {name}",
+    "partOfSeries": "part of a repeating set",
+    "cancelSeries": "Cancel the rest",
+    "cancelSeriesConfirm": "Cancel this class and every one after it in the set? Classes already held are left alone.",
+    "cancelTitle": "Cancel “{title}”?",
+    "cancelSeriesTitle": "Cancel “{title}” and the rest of the set?",
+    "pagination": "Class pages"
+  },
+  "gradebook": {
+    "title": "Gradebook",
+    "subtitle": "Every assessment and assignment on the course, and what each learner earned.",
+    "loadError": "Could not load the gradebook.",
+    "noAccess": {
+      "title": "No gradebook access",
+      "body": "Your account cannot see grades. Ask an administrator."
+    },
+    "course": "Course",
+    "show": "Show",
+    "learner": "Learner",
+    "total": "Total",
+    "outOf": "of {marks}",
+    "caption": "Grades for {course}",
+    "overrideMark": "Override mark",
+    "overrideReason": "Reason",
+    "clearOverride": "Clear override",
+    "empty": {
+      "title": "Nothing to grade yet",
+      "body": "Publish an assessment or an assignment on this course and marks will appear here.",
+      "action": "Go to assignments"
+    },
+    "mine": {
+      "title": "My grades",
+      "subtitle": "What you have earned so far, on each course.",
+      "nothingYet": "Nothing has been set on this course yet.",
+      "empty": {
+        "title": "No grades yet",
+        "body": "Your marks will appear here once work has been set and marked.",
+        "action": "Go to my courses"
+      },
+      "gpa": "Grade point average: {gpa}"
+    },
+    "rawTotal": "{total} / {outOf} raw",
+    "scheme": {
+      "heading": "Weighting",
+      "show": "Set up weighting",
+      "hide": "Hide",
+      "none": "Not weighted — the total is the plain sum of what has been marked.",
+      "summary": "Weighted: {categories}",
+      "hint": "Group the columns and give each group a share of the final mark. Groups nobody has been marked in yet are left out and the rest are scaled up, so a learner is never told they are on 32% because the exam has not happened.",
+      "category": "Category {no}",
+      "name": "Name",
+      "weight": "Weight %",
+      "dropLowest": "Drop lowest",
+      "remove": "Remove",
+      "add": "Add a category",
+      "total": "Weights add to {total}%",
+      "inAnother": "(in another category)",
+      "uncategorised": "{count, plural, one {# column is} other {# columns are}} in no category, so they count towards nothing."
+    },
+    "grade": "Grade",
+    "noGrade": "No grade yet",
+    "gradePoints": "{points} points",
+    "scale": {
+      "title": "Grade scale",
+      "help": "The letter and point bands this course reports against. Defining the bands themselves is an institute-wide setting.",
+      "label": "Scale",
+      "inherit": "Institute default ({name})",
+      "none": "No scale — percentages only"
+    }
+  },
+  "certificates": {
+    "title": "Certificates",
+    "subtitle": "Templates, and everything issued to learners who finished a course.",
+    "loadError": "Could not load certificates.",
+    "noAccess": {
+      "title": "No certificate access",
+      "body": "Your account cannot see certificates. Ask an administrator."
+    },
+    "templates": "Templates",
+    "noTemplates": "No templates yet. A certificate is printed from one, so start there.",
+    "issuedCount": "{count, plural, =0 {Never issued} one {# issued} other {# issued}}",
+    "issued": "Issued",
+    "issue": "Issue a certificate",
+    "issueTitle": "Issue a certificate",
+    "issuedOn": "Issued {date}",
+    "revoke": "Revoke",
+    "revokePrompt": "Why is this certificate being revoked? The reason is recorded.",
+    "revokedOn": "Revoked {date} — {reason}",
+    "verifyLink": "Verification page",
+    "empty": {
+      "title": "Nothing issued yet",
+      "body": "A certificate can be issued once a learner has completed the course."
+    },
+    "form": {
+      "course": "Course",
+      "template": "Template",
+      "learner": "Learner id",
+      "learnerHint": "The learner must have completed this course; the request is refused otherwise.",
+      "name": "Template name",
+      "nameHint": "For staff only — learners never see this.",
+      "title": "Heading",
+      "titlePlaceholder": "Certificate of Completion",
+      "body": "Wording",
+      "bodyHint": "The tokens learner, course, date and code — each wrapped in double curly braces — are replaced when a certificate is issued.",
+      "signatoryName": "Signed by",
+      "signatoryTitle": "Signatory title",
+      "preview": "Preview",
+      "frozenNote": "Editing this template does not change certificates already issued — each one keeps the wording it was issued with.",
+      "save": "Save template",
+      "create": "Create template"
+    },
+    "mine": {
+      "title": "My certificates",
+      "subtitle": "Share the code and anyone can check it.",
+      "share": "Share the verification link",
+      "revoked": "This certificate has been revoked.",
+      "empty": {
+        "title": "No certificates yet",
+        "body": "Finish a course and your certificate will appear here.",
+        "action": "Go to my courses"
+      }
+    },
+    "newTemplate": "New template",
+    "editTemplate": "Edit",
+    "preview": {
+      "learner": "Priya Sharma",
+      "course": "Introduction to Algebra"
+    },
+    "revokeTitle": "Revoke this certificate?",
+    "revokeBody": "The public verification page will show it as revoked, along with the reason."
+  },
+  "verify": {
+    "title": "Certificate check",
+    "valid": "This certificate is valid.",
+    "notValid": "This certificate cannot be confirmed.",
+    "unavailable": "The check could not be completed. Try again shortly.",
+    "revokedOn": "Revoked on {date}.",
+    "learner": "Awarded to",
+    "course": "Course",
+    "issued": "Issued",
+    "code": "Code: {code}"
+  },
+  "finance": {
+    "title": "Finance",
+    "subtitle": "Invoices, what has been collected, and what is still owed.",
+    "loadError": "Could not load finance.",
+    "noAccess": {
+      "title": "No finance access",
+      "body": "Your account cannot see invoices. Ask an administrator."
+    },
+    "newInvoice": "New invoice",
+    "feePlans": "Fee plans",
+    "installments": "{count} instalments",
+    "interval": {
+      "ONE_OFF": "One-off",
+      "MONTHLY": "Monthly",
+      "TERM": "Per term"
+    },
+    "summary": {
+      "billed": "Billed",
+      "collected": "Collected",
+      "outstanding": "Outstanding"
+    },
+    "filters": {
+      "status": "Status",
+      "any": "Any",
+      "apply": "Apply"
+    },
+    "status": {
+      "DRAFT": "Draft",
+      "ISSUED": "Issued",
+      "PART_PAID": "Part paid",
+      "PAID": "Paid",
+      "OVERDUE": "Overdue",
+      "VOID": "Void"
+    },
+    "methods": {
+      "CASH": "Cash",
+      "BANK_TRANSFER": "Bank transfer",
+      "CARD": "Card",
+      "UPI": "UPI",
+      "CHEQUE": "Cheque",
+      "GATEWAY": "Online"
+    },
+    "total": "Total {amount}",
+    "paid": "Paid {amount}",
+    "due": "Due {amount}",
+    "refunded": "Refunded {amount}",
+    "dueBy": "Due by {date}",
+    "noCourse": "No course",
+    "issue": "Issue",
+    "recordPayment": "Record a payment",
+    "refund": "Refund",
+    "refundPrompt": "Why is this being refunded? The reason is recorded on the credit note.",
+    "amount": "Amount",
+    "method": "Method",
+    "reference": "Reference",
+    "save": "Record",
+    "empty": {
+      "title": "No invoices yet",
+      "body": "Raise an invoice for a learner and it will appear here."
+    },
+    "form": {
+      "learner": "Learner id",
+      "learnerHint": "The account being billed. A people picker arrives with the directory work.",
+      "description": "What is being charged",
+      "dueAt": "Due date"
+    },
+    "mine": {
+      "title": "My fees",
+      "subtitle": "What you have been charged, and what is still outstanding.",
+      "howToPay": "Your institute will tell you how to pay. Payments appear here once they record them.",
+      "empty": {
+        "title": "Nothing to pay",
+        "body": "Invoices from your institute will appear here.",
+        "action": "Go to my courses"
+      }
+    },
+    "plans": {
+      "new": "New fee plan",
+      "edit": "Edit",
+      "create": "Create plan",
+      "none": "No fee plans yet. A plan is a price you can raise an invoice from.",
+      "name": "Plan name",
+      "amount": "Amount ({currency})",
+      "badAmount": "Enter the amount as a number.",
+      "interval": "Billed",
+      "installments": "Instalments",
+      "installmentsHint": "1 means paid in full.",
+      "course": "Course",
+      "anyCourse": "Any course"
+    },
+    "subtotal": "Subtotal {amount}",
+    "tax": "Tax {amount}",
+    "discount": {
+      "action": "Apply a coupon",
+      "apply": "Apply",
+      "code": "Coupon code",
+      "line": "Discount −{amount}"
+    },
+    "refundTitle": "Refund {amount}?",
+    "refundBody": "A credit note is raised against this invoice. The payment record itself is kept.",
+    "pagination": "Invoice pages"
+  },
+  "family": {
+    "title": "My children",
+    "subtitle": "Courses and marks for the learners you are recorded as a guardian for.",
+    "loadError": "Could not load your children.",
+    "noAccess": {
+      "title": "No access",
+      "body": "Your account cannot see learner progress. Ask an administrator."
+    },
+    "empty": {
+      "title": "No children linked yet",
+      "body": "An administrator at the institute records who a learner’s parent or guardian is. Once a link naming you is added, that learner’s courses and marks appear here.",
+      "action": "Back to dashboard"
+    },
+    "noRelationship": "Guardian",
+    "courseCount": "{count, plural, =0 {No courses} one {# course} other {# courses}}",
+    "completedCount": "{count, plural, one {# completed} other {# completed}}",
+    "nothingStarted": "Not started",
+    "viewChild": "View {name}",
+    "backToChildren": "← All children",
+    "courses": "Courses",
+    "noCourses": "Not enrolled in anything yet.",
+    "lessonsDone": "{done} of {total} lessons",
+    "marks": "Marks",
+    "noMarks": "No marks yet.",
+    "notMarked": "Not marked yet",
+    "nothingMarked": "Nothing marked yet",
+    "outOf": "{total} of {outOf} · {percent}%",
+    "status": {
+      "ACTIVE": "In progress",
+      "COMPLETED": "Completed",
+      "CANCELLED": "Cancelled"
+    },
+    "attendance": {
+      "title": "Attendance",
+      "none": "No classes have been held yet.",
+      "nothingMarked": "No register has been taken yet.",
+      "percent": "{value}% attended",
+      "counts": "{present} present · {late} late · {absent} absent · {excused} excused",
+      "unmarked": "{count, plural, one {# class has no register} other {# classes have no register}} — these are not counted as absences.",
+      "status": {
+        "PRESENT": "Present",
+        "LATE": "Late",
+        "ABSENT": "Absent",
+        "EXCUSED": "Excused",
+        "UNMARKED": "No register"
+      }
+    }
+  },
+  "guardians": {
+    "title": "Parents and guardians",
+    "subtitle": "People who may see {name}’s courses and marks.",
+    "none": "Nobody is recorded as a guardian.",
+    "noRelationship": "Guardian",
+    "person": "Person",
+    "choosePerson": "Choose a member…",
+    "relationship": "Relationship",
+    "relationshipPlaceholder": "Mother, Father, Guardian…",
+    "link": "Link guardian",
+    "unlink": "Unlink",
+    "confirmUnlink": "{guardian} will no longer see {learner}’s courses or marks.",
+    "confirmUnlinkAction": "Unlink",
+    "cancel": "Cancel",
+    "error": "Something went wrong."
+  },
+  "register": {
+    "title": "Who sat this paper",
+    "backToPaper": "Back to the paper",
+    "loadError": "Could not load the register.",
+    "noAccess": {
+      "title": "No access",
+      "body": "Your account cannot see sittings of this paper. Ask an administrator."
+    },
+    "empty": {
+      "title": "Nobody has sat this yet",
+      "body": "Sittings appear here as learners start the paper."
+    },
+    "attemptNo": "Attempt {no}",
+    "inProgress": "Still in progress",
+    "autoSubmitted": "Submitted by the clock",
+    "score": "{score} of {total}",
+    "unmarked": "Not marked yet",
+    "released": "Released to the learner",
+    "notReleased": "Not released yet",
+    "openAttempt": "Open",
+    "answersOf": "{name}’s answers",
+    "answered": "Answered",
+    "notAnswered": "Left blank",
+    "feedback": "Feedback: {text}",
+    "integrity": {
+      "title": "What the browser reported",
+      "BLURRED": "Left the window {count, plural, one {once} other {# times}}",
+      "FOCUSED": "Came back {count, plural, one {once} other {# times}}",
+      "PASTED": "Pasted text {count, plural, one {once} other {# times}}",
+      "COPIED": "Copied text {count, plural, one {once} other {# times}}",
+      "FULLSCREEN_EXITED": "Left full screen {count, plural, one {once} other {# times}}",
+      "RESUMED": "Resumed {count, plural, one {once} other {# times}}",
+      "away": "Away from the window for about {seconds} seconds in total",
+      "caveat": "These are things one browser reported. A dropped connection looks exactly like a switched tab, so treat them as background for your own judgement — nothing here decides anything."
+    }
+  },
+  "itemAnalysis": {
+    "title": "Item analysis",
+    "subtitle": "How each question behaved, over {attempts, plural, one {# submitted sitting} other {# submitted sittings}}.",
+    "tooFewForDiscrimination": "Discrimination needs at least {minimum} sittings before it means anything, so it is left blank until then rather than shown as noise.",
+    "loadError": "Could not load the item analysis",
+    "marks": "{marks} marks",
+    "distractors": "How the options were chosen",
+    "option": "Option",
+    "chosen": "Chosen",
+    "isKey": "(the key)",
+    "empty": {
+      "title": "Nobody has sat this paper yet",
+      "body": "The numbers appear once the first sitting is submitted.",
+      "action": "Back to the paper"
+    },
+    "noAccess": {
+      "title": "You cannot see these results",
+      "body": "This needs the “See assessment results” permission. Ask an administrator."
+    },
+    "stat": {
+      "responses": "Sittings",
+      "responsesHint": "asked this question",
+      "difficulty": "Difficulty",
+      "difficultyHint": "0–1, higher is easier",
+      "discrimination": "Discrimination",
+      "discriminationHint": "−1–1, higher separates better",
+      "average": "Average",
+      "averageHint": "marks earned"
+    },
+    "flag": {
+      "TOO_HARD": "Almost nobody got this right",
+      "TOO_EASY": "Almost everybody got this right",
+      "NEGATIVE_DISCRIMINATION": "Stronger candidates did worse on this",
+      "DEAD_DISTRACTOR": "A wrong option nobody chose",
+      "POPULAR_DISTRACTOR": "A wrong option beat the key"
+    },
+    "regrade": {
+      "action": "Re-mark this question",
+      "cancel": "Cancel",
+      "mode": "What to do",
+      "modes": {
+        "RESYNC_KEY": "Re-mark from the corrected key",
+        "AWARD_FULL": "Give everyone full marks"
+      },
+      "modeHints": {
+        "RESYNC_KEY": "Fix the question in the bank first. Sittings whose options no longer match are skipped rather than guessed at.",
+        "AWARD_FULL": "For a question that turned out to have no right answer."
+      },
+      "reason": "Why (recorded in the audit log)",
+      "confirm": "This changes marks across every sitting of this paper, including any already released. Continue?",
+      "done": "Re-marked {touched} sittings; {changed} ended up with a different mark, of which {released} had already been released to the candidate.",
+      "skipped": "{count} were skipped because their options no longer match the bank question.",
+      "failed": "Could not re-mark this question",
+      "title": "Re-mark this question?",
+      "confirmResync": "Every sitting of this paper is marked again from the corrected key, including any already released. Sittings whose options no longer match the bank question are skipped.",
+      "confirmAward": "Every candidate is given full marks for this question, across every sitting of this paper — including any already released."
+    }
+  },
+  "gradeScales": {
+    "title": "Grade scales",
+    "subtitle": "The letter and GPA bands your institute reports results against. A course uses the default unless it picks another.",
+    "loadError": "Could not load the grade scales.",
+    "noAccess": {
+      "title": "No access to grade scales",
+      "body": "Your account cannot see grades. Ask an administrator."
+    },
+    "create": "New scale",
+    "edit": "Edit",
+    "default": "Default",
+    "usedBy": "{count, plural, =0 {No courses use this scale} one {# course uses this scale} other {# courses use this scale}}",
+    "bandsCaption": "Bands in {name}",
+    "empty": {
+      "title": "No grade scales yet",
+      "body": "Add one to report results as letters or grade points. Without a scale, results stay as percentages."
+    },
+    "band": {
+      "label": "Grade",
+      "from": "From %",
+      "points": "Points",
+      "pass": "Pass",
+      "fail": "Fail"
+    },
+    "form": {
+      "create": "New grade scale",
+      "edit": "Edit grade scale",
+      "name": "Name",
+      "default": "Use this scale for courses that have not picked one",
+      "addBand": "Add band"
+    },
+    "warn": {
+      "floor": "The lowest band must start at 0% — otherwise a low result falls outside the scale and gets no grade at all.",
+      "duplicate": "Two bands start at the same percentage. The grade would be ambiguous.",
+      "points": "Either every band carries points or none does — a GPA averaged over part of a scale means nothing."
+    }
+  },
+  "attendance": {
+    "title": "Attendance",
+    "subtitle": "Every class on the course and who was there, with each learner’s percentage.",
+    "loadError": "Could not load the register.",
+    "noAccess": {
+      "title": "No access to attendance",
+      "body": "Your account cannot see registers. Ask an administrator."
+    },
+    "noCourses": {
+      "title": "No courses yet",
+      "body": "Create a course and schedule a class, and its register will appear here."
+    },
+    "course": "Course",
+    "show": "Show",
+    "learner": "Learner",
+    "percent": "Attendance",
+    "unmarked": "Not marked",
+    "nothingMarked": "Nothing marked yet",
+    "ofClasses": "{present} of {counted} classes",
+    "belowMinimum": "Below the {min}% minimum",
+    "caption": "Attendance for {course}",
+    "status": {
+      "PRESENT": "Present",
+      "LATE": "Late",
+      "ABSENT": "Absent",
+      "EXCUSED": "Excused"
+    },
+    "empty": {
+      "title": "No classes on this course yet",
+      "body": "Schedule a class and take its register, and this grid will fill in.",
+      "action": "Go to live classes"
+    },
+    "rule": {
+      "title": "Minimum attendance",
+      "help": "Report a minimum, and optionally enforce it. Enforcing it stops a learner below the bar from starting an assessment on this course — a learner nobody has marked is never stopped.",
+      "min": "Minimum %",
+      "blocks": "Stop learners below the minimum from sitting assessments",
+      "clear": "Remove the rule"
+    },
+    "pending": {
+      "title": "Attendance corrections ({count})",
+      "line": "{name} asks for {session} to be changed from {from} to {to}.",
+      "note": "Note (optional)",
+      "approve": "Approve",
+      "reject": "Reject"
+    }
+  },
+  "pricing": {
+    "title": "Pricing rules",
+    "subtitle": "The tax rates, coupons and awards your bills are charged by.",
+    "loadError": "Could not load the pricing rules.",
+    "noAccess": {
+      "title": "No access to pricing",
+      "body": "Your account cannot raise invoices. Ask an administrator."
+    },
+    "tax": {
+      "title": "Tax rates",
+      "help": "Picked per line on an invoice, so one bill can carry an exempt line and a taxed one. A rate is copied onto the line when the invoice is raised — changing it later never restates a bill already issued.",
+      "add": "Add a rate",
+      "name": "Name",
+      "percent": "Rate %",
+      "registration": "Registration number",
+      "archive": "Archive",
+      "restore": "Restore",
+      "empty": "No tax rates yet. Invoices are raised without tax until you add one."
+    },
+    "coupon": {
+      "title": "Coupons",
+      "help": "A code a learner produces. Either a percentage or a fixed amount, never both — and it comes off before tax.",
+      "add": "Add a coupon",
+      "code": "Code",
+      "percent": "% off",
+      "amount": "Amount off",
+      "endsAt": "Valid until",
+      "maxRedemptions": "Max uses",
+      "redeemed": "Used {count} of {max}",
+      "until": "until {date}",
+      "inactive": "inactive",
+      "activate": "Activate",
+      "deactivate": "Deactivate",
+      "empty": "No coupons yet."
+    },
+    "scholarship": {
+      "title": "Scholarships and awards",
+      "help": "Granted to one learner rather than typed by them. Applied to their invoices while it is in force.",
+      "allCourses": "all courses",
+      "inactive": "inactive",
+      "empty": {
+        "title": "No awards granted",
+        "body": "A scholarship names a learner, so it is granted from their page in the people directory.",
+        "action": "Go to people"
+      }
+    }
+  },
+  "financeReports": {
+    "title": "Collections",
+    "subtitle": "What was billed and collected in a period, and what is still owed today.",
+    "loadError": "Could not load the report.",
+    "noAccess": {
+      "title": "No access to finance reports",
+      "body": "Your account cannot see invoices. Ask an administrator."
+    },
+    "from": "From",
+    "to": "To",
+    "course": "Course",
+    "allCourses": "All courses",
+    "apply": "Apply",
+    "billed": "Billed",
+    "collected": "Collected",
+    "refunded": "Refunded",
+    "outstanding": "Outstanding",
+    "inWindow": "in the selected period",
+    "asAtToday": "as at today",
+    "method": {
+      "CASH": "Cash",
+      "BANK_TRANSFER": "Bank transfer",
+      "CARD": "Card",
+      "UPI": "UPI",
+      "CHEQUE": "Cheque",
+      "GATEWAY": "Online payment"
+    },
+    "byMethod": {
+      "title": "Collected by method",
+      "count": "{count, plural, one {# payment} other {# payments}}",
+      "empty": "No payments in this period."
+    },
+    "tax": {
+      "title": "Tax charged",
+      "empty": "No tax charged in this period."
+    },
+    "byCourse": {
+      "title": "By course",
+      "line": "billed {billed} · collected {collected} · outstanding {outstanding}",
+      "noCourse": "Not tied to a course",
+      "empty": "Nothing billed yet."
+    },
+    "ageing": {
+      "title": "Outstanding by age",
+      "help": "As at today, whatever period is selected above — a debt does not belong to the month it was raised in.",
+      "caption": "Outstanding balances by age",
+      "learner": "Learner",
+      "total": "Total",
+      "oldest": "{days} days overdue",
+      "bucket": {
+        "CURRENT": "Not yet due",
+        "DAYS_1_30": "1–30 days",
+        "DAYS_31_60": "31–60 days",
+        "DAYS_61_90": "61–90 days",
+        "DAYS_90_PLUS": "90+ days"
+      },
+      "empty": {
+        "title": "Nothing outstanding",
+        "body": "Every issued invoice has been settled.",
+        "action": "Go to invoices"
+      }
+    }
+  },
+  "reports": {
+    "title": "Analytics & reports",
+    "subtitle": "The numbers you are allowed to see, and the questions you have saved.",
+    "noAccess": {
+      "title": "You do not have access to analytics",
+      "body": "Ask an administrator for the reports permission."
+    },
+    "run": "Run",
+    "running": "Running…",
+    "runError": "The report could not be run.",
+    "delete": "Delete",
+    "deleteError": "The report could not be deleted.",
+    "saveError": "The report could not be saved.",
+    "exportCsv": "Download CSV",
+    "noRecordAccess": "You cannot see these records",
+    "saved": {
+      "title": "Saved reports",
+      "shared": "Shared",
+      "empty": {
+        "title": "No reports yet",
+        "body": "Build one to ask a question of your enrolments, enquiries, marks or takings."
+      }
+    },
+    "result": {
+      "empty": "Nothing matched.",
+      "count": "{count} rows",
+      "truncated": "cut off at the row limit"
+    },
+    "schedule": {
+      "NONE": "Not scheduled",
+      "DAILY": "Every day",
+      "WEEKLY": "Every week",
+      "MONTHLY": "Every month"
+    },
+    "builder": {
+      "open": "Build a report",
+      "close": "Cancel",
+      "save": "Save report",
+      "saving": "Saving…",
+      "name": "Name",
+      "subject": "About",
+      "description": "Description",
+      "columns": "Columns",
+      "sensitive": "personal data",
+      "groupBy": "Group by",
+      "noGroup": "Do not group",
+      "filter": "Filter on",
+      "noFilter": "No filter",
+      "filterOp": "Comparison",
+      "filterValue": "Value",
+      "schedule": "Email it",
+      "recipients": "Send to (comma separated)",
+      "share": "Share with colleagues",
+      "shareNote": "Sharing shares the question, not the answer. Everyone who opens it sees only records they may already see."
+    },
+    "entities": {
+      "enrollments": "Enrolments",
+      "leads": "Enquiries",
+      "applications": "Applications",
+      "payments": "Payments",
+      "attempts": "Assessment sittings",
+      "attendance": "Attendance"
+    },
+    "measures": {
+      "count": "Count",
+      "sum": "Total",
+      "avg": "Average",
+      "min": "Lowest",
+      "max": "Highest"
+    },
+    "columns": {
+      "learnerName": "Learner",
+      "learnerEmail": "Email",
+      "courseTitle": "Course",
+      "status": "Status",
+      "enrolledAt": "Enrolled",
+      "completedAt": "Completed",
+      "name": "Name",
+      "email": "Email",
+      "phone": "Phone",
+      "source": "Source",
+      "sourceDetail": "Campaign",
+      "stageName": "Stage",
+      "createdAt": "Created",
+      "closedAt": "Closed",
+      "lostReason": "Reason lost",
+      "reference": "Reference",
+      "applicantName": "Applicant",
+      "applicantEmail": "Applicant email",
+      "submittedAt": "Submitted",
+      "decidedAt": "Decided",
+      "invoiceNumber": "Invoice",
+      "amountMinor": "Amount",
+      "currency": "Currency",
+      "method": "Method",
+      "paidAt": "Paid",
+      "assessmentTitle": "Paper",
+      "attemptNo": "Sitting",
+      "startedAt": "Started",
+      "releasedAt": "Released",
+      "autoSubmitted": "Auto-submitted",
+      "sessionTitle": "Class",
+      "joinedAt": "Joined",
+      "markedAt": "Marked",
+      "note": "Note"
+    },
+    "widgets": {
+      "activeLearners": {
+        "label": "Active learners"
+      },
+      "completions": {
+        "label": "Completions",
+        "caption": "Enrolments finished"
+      },
+      "publishedCourses": {
+        "label": "Published courses"
+      },
+      "openEnquiries": {
+        "label": "Open enquiries"
+      },
+      "conversionRate": {
+        "label": "Conversion",
+        "caption": "Of enquiries that closed"
+      },
+      "pendingApplications": {
+        "label": "Applications to decide"
+      },
+      "collected30d": {
+        "label": "Collected",
+        "caption": "Last 30 days"
+      },
+      "awaitingRelease": {
+        "label": "Results to release",
+        "caption": "Submitted, not yet released"
+      },
+      "attendanceRate": {
+        "label": "Attendance",
+        "caption": "Last 30 days"
+      }
+    },
+    "backToDashboard": "Back to the dashboard",
+    "tableCaption": "Report results"
+  },
+  "site": {
+    "title": "Public website",
+    "subtitle": "The pages, news and events a visitor sees. Nothing here is public until the site is online and the item is published.",
+    "viewPublic": "View the live site →",
+    "loadError": "The website could not be loaded.",
+    "saveError": "That could not be saved.",
+    "noAccess": {
+      "title": "You do not have access to the website",
+      "body": "Ask an administrator for the website permission."
+    },
+    "save": "Save",
+    "saving": "Saving…",
+    "cancel": "Cancel",
+    "edit": "Edit",
+    "delete": "Delete",
+    "publish": "Publish",
+    "unpublish": "Take down",
+    "body": "Body",
+    "bodyNote": "Markdown. Anything that looks like HTML will appear on the site as the characters you typed.",
+    "status": {
+      "DRAFT": "Draft",
+      "IN_REVIEW": "In review",
+      "PUBLISHED": "Published",
+      "ARCHIVED": "Deleted"
+    },
+    "kind": {
+      "POST": "Post",
+      "NEWS": "News",
+      "EVENT": "Event"
+    },
+    "settings": {
+      "title": "Site settings",
+      "save": "Save settings",
+      "online": "Put the site online",
+      "onlineNote": "Until this is on, nothing is public — however many pages you have published.",
+      "tagline": "Tagline",
+      "about": "About",
+      "contactEmail": "Contact email",
+      "contactPhone": "Contact phone",
+      "address": "Address",
+      "social": "Social links",
+      "socialNote": "One per line, as name=https://… Only http(s) addresses are accepted.",
+      "seoTitle": "Search title",
+      "seoDesc": "Search description"
+    },
+    "pages": {
+      "title": "Pages",
+      "add": "Add a page",
+      "pageTitle": "Title",
+      "url": "URL",
+      "showInNav": "Show in the menu",
+      "hiddenFromNav": "not in the menu",
+      "position": "Order",
+      "editing": "Editing {title}",
+      "empty": {
+        "title": "No pages yet",
+        "body": "An about page and an admissions page are the two most visitors look for."
+      }
+    },
+    "posts": {
+      "title": "News & events",
+      "add": "Add a post",
+      "kind": "Kind",
+      "postTitle": "Title",
+      "excerpt": "Summary",
+      "eventAt": "When",
+      "location": "Where",
+      "tags": "Tags (comma separated)",
+      "editing": "Editing {title}",
+      "empty": {
+        "title": "Nothing published yet",
+        "body": "Announce an open day, or write your first post."
+      }
+    },
+    "gallery": {
+      "title": "Gallery",
+      "subtitle": "Photographs shown on the public site. Every picture needs a description — it is what a visitor using a screen reader hears in its place.",
+      "add": "Add a photograph",
+      "empty": "No photographs yet."
+    }
+  },
+  "placements": {
+    "title": "Placements",
+    "subtitle": "Openings, candidates and how far each of them got.",
+    "cancel": "Cancel",
+    "saving": "Saving…",
+    "actionError": "That could not be done.",
+    "noAccess": {
+      "title": "You do not have access to placements",
+      "body": "Ask an administrator for the placements permission."
+    },
+    "status": {
+      "DRAFT": "Draft",
+      "OPEN": "Open",
+      "CLOSED": "Closed"
+    },
+    "stage": {
+      "APPLIED": "Applied",
+      "SHORTLISTED": "Shortlisted",
+      "INTERVIEWED": "Interviewed",
+      "OFFERED": "Offered",
+      "JOINED": "Joined",
+      "REJECTED": "Rejected",
+      "WITHDRAWN": "Withdrawn"
+    },
+    "funnel": {
+      "title": "Funnel",
+      "rate": "{percent}% of applicants joined",
+      "noRate": "Nobody has applied yet",
+      "exits": "{rejected} rejected · {withdrawn} withdrew",
+      "note": "A candidate rejected after their interview still counts as having reached it."
+    },
+    "jobs": {
+      "title": "Openings",
+      "add": "Post a role",
+      "save": "Post it",
+      "company": "Company",
+      "role": "Role",
+      "description": "Description",
+      "location": "Location",
+      "ctc": "Package (per year)",
+      "minimum": "Minimum %",
+      "closes": "Closes",
+      "drive": "Part of a drive",
+      "noDrive": "Not part of a drive",
+      "draftNote": "A new role is a draft. Open it when you are ready for applications.",
+      "minPercent": "{percent}% minimum",
+      "openTo": "Open to {courses}",
+      "applicants": "{count} applied",
+      "apply": "Apply",
+      "close": "Close it",
+      "open": "Open it",
+      "empty": {
+        "title": "No openings yet",
+        "body": "Post a role and learners on the eligible courses can apply."
+      }
+    },
+    "applications": {
+      "title": "Candidates",
+      "moveTo": "Stage for {name}",
+      "empty": {
+        "title": "No applications yet",
+        "body": "Applications appear here as candidates apply.",
+        "cta": "Back to openings"
+      }
+    }
+  },
+  "interviews": {
+    "title": "Interviews",
+    "subtitle": "Who is being seen, by whom, and what the panel thought.",
+    "filter": "Which interviews",
+    "mine": "Mine",
+    "all": "All",
+    "schedule": "Schedule one",
+    "cancel": "Cancel",
+    "saving": "Saving…",
+    "loadError": "Interviews could not be loaded.",
+    "actionError": "That could not be done.",
+    "noAccess": {
+      "title": "You do not have access to interviews",
+      "body": "Ask an administrator for the interviews permission."
+    },
+    "empty": {
+      "title": "Nothing scheduled",
+      "body": "Schedule an interview and name the panel.",
+      "bodyMine": "You are not on any interview panel at the moment.",
+      "cta": "See openings"
+    },
+    "unnamedCandidate": "Candidate",
+    "round": "Round {round}",
+    "roundLabel": "Round",
+    "panel": "Panel: {names}",
+    "panelLabel": "Panel",
+    "panelNote": "Everyone named files their own scorecard. Nobody sees another panellist’s until they may.",
+    "candidate": "Candidate",
+    "choosePerson": "Choose a person",
+    "kind": "Kind",
+    "modeLabel": "Mode",
+    "when": "When",
+    "duration": "Minutes",
+    "meetingUrl": "Meeting link",
+    "setStatus": "Interview status",
+    "mode": {
+      "ONLINE": "Online",
+      "IN_PERSON": "In person",
+      "PHONE": "Phone"
+    },
+    "status": {
+      "SCHEDULED": "Scheduled",
+      "COMPLETED": "Completed",
+      "CANCELLED": "Cancelled",
+      "NO_SHOW": "No show"
+    },
+    "recommendation": {
+      "STRONG_YES": "Strong yes",
+      "YES": "Yes",
+      "NO": "No",
+      "STRONG_NO": "Strong no"
+    },
+    "recommendationLabel": "Recommendation",
+    "aggregate": "Panel: {score}/5 · {recommendation} · {submitted} of {expected} in",
+    "fileScorecard": "File your scorecard",
+    "submitScorecard": "Submit",
+    "competency": "Competency",
+    "score": "Score",
+    "weight": "Weight",
+    "addCompetency": "Add a competency",
+    "notes": "Notes",
+    "scoreNote": "Your score is the weighted average of these lines. It is never typed directly."
+  },
+  "webhooks": {
+    "title": "Webhooks",
+    "subtitle": "Where this institute’s events are posted, and whether they arrived.",
+    "loadError": "Webhooks could not be loaded.",
+    "actionError": "That could not be done.",
+    "noAccess": {
+      "title": "You do not have access to webhooks",
+      "body": "Ask an administrator for the webhooks permission."
+    },
+    "endpoints": "Endpoints",
+    "deliveries": "Recent deliveries",
+    "noDeliveries": "Nothing has been sent yet.",
+    "add": "Add an endpoint",
+    "cancel": "Cancel",
+    "save": "Add it",
+    "name": "Name",
+    "url": "URL",
+    "events": "Events",
+    "eventsNote": "This list is every event this platform actually sends. Nothing else can be subscribed to.",
+    "active": "active",
+    "inactive": "disabled",
+    "enable": "Enable",
+    "disable": "Disable",
+    "delete": "Delete",
+    "retry": "Send again",
+    "pending": "{count} waiting",
+    "failed": "{count} failed",
+    "attempts": "{count} attempts",
+    "status": {
+      "PENDING": "Waiting",
+      "DELIVERED": "Delivered",
+      "FAILED": "Failed"
+    },
+    "secret": {
+      "title": "Signing secret for {name}",
+      "note": "Copy it now. It is stored as a hash and cannot be shown again.",
+      "dismiss": "I have copied it"
+    },
+    "empty": {
+      "title": "No endpoints yet",
+      "body": "Add one and we will POST your events to it, signed."
+    }
+  },
+  "platform": {
+    "title": "Platform",
+    "subtitle": "Feature switches, machine credentials and what the background worker is doing.",
+    "cancel": "Cancel",
+    "actionError": "That could not be done.",
+    "noAccess": {
+      "title": "You do not have access to platform settings",
+      "body": "Ask an administrator for the platform permissions."
+    },
+    "flags": {
+      "title": "Features",
+      "on": "on",
+      "off": "off",
+      "default": "Platform default: {state}",
+      "overridden": "Overridden for this institute: {state}",
+      "turnOn": "Turn on",
+      "turnOff": "Turn off",
+      "clear": "Follow the default"
+    },
+    "keys": {
+      "title": "API keys",
+      "create": "Create a key",
+      "name": "Name",
+      "scopes": "Permissions (comma separated)",
+      "scopesNote": "A key can never do more than you can. Anything you do not hold is refused.",
+      "created": "Key for {name}",
+      "onceOnly": "Copy it now. Only a hash is stored, so it cannot be shown again.",
+      "dismiss": "I have copied it",
+      "revoke": "Revoke",
+      "revoked": "revoked",
+      "notWiredYet": "Keys can be created, scoped and revoked, and their hashes are stored properly — but no API route accepts one yet. They are not a way in until that lands.",
+      "empty": {
+        "title": "No keys yet",
+        "body": "Create one when a system of yours needs to talk to ours."
+      }
+    },
+    "jobs": {
+      "title": "Background work",
+      "queue": "Queue",
+      "pending": "Waiting",
+      "failed": "Failed",
+      "failedLabel": "failed — needs attention",
+      "lastSuccess": "Last success",
+      "never": "never",
+      "note": "These are counts of real rows. There is no queue server to ask and no metrics store to read, so there is no throughput graph here.",
+      "caption": "Background jobs, and when each last ran"
+    }
+  },
+  "exports": {
+    "title": "Exports",
+    "subtitle": "Files you have asked for. They are produced in the background and expire on their own.",
+    "loadError": "Exports could not be loaded.",
+    "requestError": "The export could not be requested.",
+    "noAccess": {
+      "title": "You do not have access to exports",
+      "body": "Ask an administrator for the export permission."
+    },
+    "subject": "Export",
+    "request": "Request it",
+    "requesting": "Requesting…",
+    "download": "Download",
+    "rows": "{count} rows",
+    "expires": "expires {at}",
+    "expiryNote": "An export is a file of records. It is deleted a day after it is produced, and you can always ask for it again.",
+    "status": {
+      "PENDING": "Queued",
+      "RUNNING": "Producing…",
+      "READY": "Ready",
+      "FAILED": "Failed",
+      "EXPIRED": "Expired"
+    },
+    "entities": {
+      "enrollments": "Enrolments",
+      "leads": "Enquiries",
+      "applications": "Applications",
+      "payments": "Payments",
+      "attempts": "Assessment sittings",
+      "attendance": "Attendance"
+    },
+    "empty": {
+      "title": "No exports yet",
+      "body": "Ask for one and it will appear here when the file is ready.",
+      "cta": "Go to reports"
+    }
+  },
+  "views": {
+    "label": "View",
+    "none": "All enquiries",
+    "save": "Save this view",
+    "name": "Name",
+    "shared": "Share with colleagues",
+    "delete": "Delete view",
+    "saveError": "The view could not be saved."
+  },
+  "bulk": {
+    "selected": "{count} selected",
+    "clear": "Clear",
+    "assign": "Assign to…",
+    "unassign": "Unassign",
+    "move": "Move to…",
+    "delete": "Delete",
+    "confirmDelete": "Delete {count} enquiries?",
+    "done": "{succeeded} updated",
+    "partial": "{succeeded} updated, {failed} could not be",
+    "error": "That could not be done.",
+    "confirmDeleteBody": "The enquiries and their follow-ups are removed from the board. An administrator can restore them."
+  },
+  "staff": {
+    "title": "Staff",
+    "subtitle": "Employment records for the people who work here. A record attaches to an account that already exists.",
+    "loadError": "The staff directory could not be loaded.",
+    "actionError": "That change could not be saved.",
+    "noAccess": {
+      "title": "You do not have access to staff records",
+      "body": "Ask an administrator for the HR staff permission."
+    },
+    "add": "Add a colleague",
+    "edit": "Edit",
+    "cancel": "Cancel",
+    "empty": {
+      "title": "No staff records yet",
+      "body": "A staff record is added for somebody who has already accepted an invitation to this institute.",
+      "cta": "Invite someone"
+    },
+    "columns": {
+      "person": "Person",
+      "code": "Code",
+      "role": "Role",
+      "reportsTo": "Reports to",
+      "status": "Status",
+      "actions": "Actions"
+    },
+    "status": {
+      "ACTIVE": "Active",
+      "ON_NOTICE": "On notice",
+      "EXITED": "Exited"
+    },
+    "employment": {
+      "FULL_TIME": "Full time",
+      "PART_TIME": "Part time",
+      "CONTRACT": "Contract",
+      "VISITING": "Visiting",
+      "INTERN": "Intern"
+    },
+    "form": {
+      "person": "Person",
+      "noMembers": "Everyone in this institute already has a staff record. Invite someone first.",
+      "code": "Employee code",
+      "joined": "Joined on",
+      "designation": "Designation",
+      "department": "Department",
+      "employment": "Employment",
+      "reportsTo": "Reports to",
+      "noManager": "Nobody",
+      "phone": "Work phone",
+      "status": "Status",
+      "exited": "Last working day",
+      "save": "Save"
+    },
+    "entitlement": {
+      "open": "Leave allowance",
+      "title": "Leave allowance for {name}",
+      "type": "Kind of leave",
+      "year": "Year",
+      "days": "Days",
+      "note": "Why this differs from the standard allowance",
+      "help": "Setting an allowance replaces the leave type’s standard one for this person and year. What has already been taken is not affected.",
+      "save": "Save allowance"
+    },
+    "tableCaption": "Staff, their role and their employment status"
+  },
+  "leave": {
+    "title": "Leave",
+    "subtitle": "Your allowance, your requests, and anything waiting on your decision.",
+    "loadError": "Leave could not be loaded.",
+    "actionError": "That could not be saved.",
+    "noAccess": {
+      "title": "You do not have access to leave",
+      "body": "Ask an administrator for the HR leave permission."
+    },
+    "noRecord": "You have no staff record, so there is no leave to show. Ask HR to add one.",
+    "apply": "Apply for leave",
+    "cancel": "Cancel",
+    "approve": "Approve",
+    "decline": "Decline",
+    "withdraw": "Withdraw",
+    "empty": {
+      "cta": "Back to the dashboard"
+    },
+    "balances": {
+      "title": "What you have left",
+      "none": "No kinds of leave have been set up yet.",
+      "detail": "{entitled} allowed · {taken} taken · {pending} awaiting a decision",
+      "unpaid": "Unpaid — not counted against an allowance."
+    },
+    "mine": {
+      "title": "Your requests",
+      "empty": {
+        "title": "No leave requested",
+        "body": "Applying tells your reporting manager, who decides it."
+      }
+    },
+    "decide": {
+      "title": "Waiting on you"
+    },
+    "status": {
+      "PENDING": "Awaiting a decision",
+      "APPROVED": "Approved",
+      "REJECTED": "Declined",
+      "CANCELLED": "Withdrawn"
+    },
+    "form": {
+      "type": "Kind of leave",
+      "from": "From",
+      "to": "To",
+      "halfDay": "Half a day",
+      "reason": "Reason",
+      "countNote": "The number of days is worked out from the institute’s working week and holidays — weekends and closed days are not counted.",
+      "submit": "Send the request"
+    },
+    "types": {
+      "title": "Kinds of leave",
+      "subtitle": "What this institute grants, and how much of it a year carries.",
+      "add": "Add a kind of leave",
+      "name": "Name",
+      "days": "Days a year",
+      "isPaid": "Paid",
+      "paid": "paid",
+      "unpaid": "unpaid",
+      "save": "Save"
+    }
+  },
+  "staffRegister": {
+    "title": "Staff register",
+    "subtitle": "Who was in, one day at a time. Approved leave is shown from the leave record rather than copied here.",
+    "loadError": "The register could not be loaded.",
+    "actionError": "The register could not be saved.",
+    "noAccess": {
+      "title": "You do not have access to the staff register",
+      "body": "Ask an administrator for the HR attendance permission."
+    },
+    "date": "Date",
+    "closed": "Closed: {reason}",
+    "cancel": "Cancel",
+    "onLeave": "On leave",
+    "unmarked": "Not marked",
+    "markFor": "Attendance for {name}",
+    "save": "Save the register",
+    "saving": "Saving…",
+    "empty": {
+      "title": "Nobody to mark",
+      "body": "The register lists staff records. Add one and this day will list them.",
+      "cta": "Go to staff"
+    },
+    "columns": {
+      "person": "Person",
+      "department": "Department",
+      "status": "Status"
+    },
+    "status": {
+      "PRESENT": "Present",
+      "ABSENT": "Absent",
+      "HALF_DAY": "Half day",
+      "LEAVE": "On leave",
+      "HOLIDAY": "Holiday",
+      "WEEKLY_OFF": "Weekly off"
+    },
+    "calendar": {
+      "title": "Holidays",
+      "subtitle": "Days the institute is closed. Leave that lands on one does not use up an allowance.",
+      "add": "Add a holiday",
+      "date": "Date",
+      "name": "Occasion",
+      "save": "Add it",
+      "remove": "Remove",
+      "none": "No holidays recorded for this year."
+    },
+    "week": {
+      "title": "The working week",
+      "subtitle": "Which days count as working days when leave is counted.",
+      "save": "Save the week",
+      "day": {
+        "1": "Monday",
+        "2": "Tuesday",
+        "3": "Wednesday",
+        "4": "Thursday",
+        "5": "Friday",
+        "6": "Saturday",
+        "7": "Sunday"
+      }
+    },
+    "tableCaption": "Attendance for each member of staff on the chosen day"
+  },
+  "risk": {
+    "title": "Learners who may be falling behind",
+    "subtitle": "Worked out from attendance, activity and recent marks. It is a prompt to have a conversation, not a verdict — and the learner never sees it.",
+    "loadError": "This could not be loaded.",
+    "actionError": "That could not be saved.",
+    "noAccess": {
+      "title": "You do not have access to this",
+      "body": "Ask an administrator for the risk permission."
+    },
+    "lastRun": "Last worked out {at}",
+    "neverRun": "This has not been worked out yet. It runs once a day in the background.",
+    "cancel": "Cancel",
+    "log": "Record a follow-up",
+    "scoreThen": "score was {score}",
+    "honesty": "These numbers come from your own records — nothing here is a model’s opinion, and nothing is hidden from you that produced them. Nothing on this screen restricts what a learner can do.",
+    "empty": {
+      "title": "Nobody stands out",
+      "body": "Every learner is active, attending and marked within the usual range.",
+      "pendingTitle": "Nothing worked out yet",
+      "pendingBody": "The first pass runs in the background within a day of learners enrolling.",
+      "cta": "See learners"
+    },
+    "band": {
+      "LOW": "Fine",
+      "MEDIUM": "Worth a look",
+      "HIGH": "Needs attention"
+    },
+    "confidence": {
+      "LOW": "little to go on",
+      "MEDIUM": "some evidence",
+      "HIGH": "good evidence"
+    },
+    "factor": {
+      "inactive": "Has not opened a lesson in {value} days",
+      "slowProgress": "Only {value}% through the course",
+      "lowAttendance": "Attendance is {value}%",
+      "lowScores": "Recent marks average {value}%",
+      "fallingScores": "Marks have fallen {value} points since the previous sitting"
+    },
+    "suggestion": {
+      "inactive": "Try reaching them directly — a learner who has stopped opening lessons rarely comes back on their own.",
+      "slowProgress": "Ask what is in the way. A learner this far behind often needs the plan changed, not more time.",
+      "lowAttendance": "Check for a clash. Attendance this low is usually a timetable problem before it is a motivation one.",
+      "lowScores": "Offer to go over the recent topics. The marks say the material is not landing.",
+      "fallingScores": "Something changed recently. Worth asking what, before the next paper."
+    },
+    "kind": {
+      "CALLED": "Called",
+      "MESSAGED": "Messaged",
+      "MET": "Met",
+      "ADJUSTED": "Adjusted their plan",
+      "NOTED": "Noted"
+    },
+    "form": {
+      "kind": "What you did",
+      "note": "What happened",
+      "save": "Record it"
+    }
+  },
+  "learningPath": {
+    "title": "What to study next",
+    "subtitle": "Worked out from what you have finished and what you have answered.",
+    "loadError": "This could not be loaded.",
+    "noAccess": {
+      "title": "You do not have access to this",
+      "body": "Ask an administrator for access."
+    },
+    "empty": {
+      "title": "Nothing to suggest yet",
+      "body": "Once you have opened a few lessons and answered some questions, this will fill in.",
+      "cta": "Go to my courses"
+    },
+    "next": {
+      "title": "Next up",
+      "open": "Open the course",
+      "finished": "You have finished every lesson on your courses."
+    },
+    "skipped": {
+      "title": "Left behind",
+      "body": "Lessons you went past without finishing. Reading a course out of order is normal — these are just the ones most likely to explain a question you could not answer."
+    },
+    "weak": {
+      "title": "Worth revising",
+      "detail": "{accuracy}% over {answered} questions"
+    },
+    "strong": {
+      "title": "You are on top of these"
+    },
+    "evidenceNote": "Topics come from the tags on questions you have answered, and only appear once there are enough answers to mean something. We do not guess which lesson covers a topic — lessons are not tagged yet."
+  },
+  "practice": {
+    "title": "Interview practice",
+    "subtitle": "Practise answering, and get feedback. Nobody else can see any of this.",
+    "loadError": "This could not be loaded.",
+    "actionError": "That did not work.",
+    "noAccess": {
+      "title": "You do not have access to this",
+      "body": "Ask an administrator for access."
+    },
+    "unavailable": "Interview practice needs an AI provider, and this deployment has none configured. Nothing is broken — the feature simply is not available here.",
+    "start": "Start a practice",
+    "cancel": "Cancel",
+    "privacy": "A practice run is yours. There is no permission in this system that lets a teacher or an administrator read it.",
+    "status": {
+      "DRAFTED": "Questions ready",
+      "ANSWERED": "Answered",
+      "REVIEWED": "Reviewed"
+    },
+    "form": {
+      "role": "What role are you practising for?",
+      "focus": "Anything to focus on? (optional)",
+      "submit": "Set my questions",
+      "working": "Writing questions…",
+      "review": "Send for review",
+      "reviewing": "Reading your answers…"
+    },
+    "feedback": {
+      "strengths": "What went well",
+      "improvements": "What to try next time",
+      "rating": "Rated {rating} out of 5",
+      "noAnswer": "You left this one blank.",
+      "provenance": "Reviewed by {model}."
+    },
+    "empty": {
+      "title": "No practice yet",
+      "body": "Say what role you are going for and you will get five questions to answer.",
+      "unavailable": "Interview practice is not available on this deployment.",
+      "cta": "Go to my courses"
+    }
+  },
+  "fields": {
+    "title": "Extra fields & approvals",
+    "subtitle": "What this institute records beyond the built-in fields, and who decides what.",
+    "loadError": "This could not be loaded.",
+    "actionError": "That could not be saved.",
+    "noAccess": {
+      "title": "You do not have access to this",
+      "body": "Ask an administrator for the custom-fields permission."
+    },
+    "add": "Add a field",
+    "cancel": "Cancel",
+    "archive": "Archive",
+    "restore": "Restore",
+    "archived": "archived",
+    "requiredShort": "required",
+    "list": {
+      "title": "Extra fields"
+    },
+    "empty": {
+      "title": "No extra fields yet",
+      "body": "Add one and it appears on the matching form straight away — no release needed."
+    },
+    "entity": {
+      "COURSE": "Courses",
+      "LEAD": "Enquiries",
+      "STAFF": "Staff records"
+    },
+    "kind": {
+      "TEXT": "Text",
+      "LONG_TEXT": "Long text",
+      "NUMBER": "Number",
+      "BOOLEAN": "Yes / no",
+      "DATE": "Date",
+      "SELECT": "One of a list",
+      "MULTI_SELECT": "Any of a list",
+      "EMAIL": "Email address",
+      "URL": "Web address"
+    },
+    "form": {
+      "entity": "Add it to",
+      "kind": "Kind",
+      "label": "What people see",
+      "key": "Key",
+      "keyNote": "Lowercase letters, numbers and underscores. It cannot be changed later — every stored value is filed under it.",
+      "help": "Help text (optional)",
+      "options": "Options",
+      "optionsNote": "For a list field: the choices, separated by commas.",
+      "required": "Required",
+      "save": "Add the field"
+    },
+    "chains": {
+      "title": "Approval chains",
+      "narrowsNote": "A chain says who decides and in what order. It cannot grant anybody the right to decide — that is still their permission, so a step can only route a decision to somebody who could already make it.",
+      "add": "Add a chain",
+      "name": "Name",
+      "minDays": "Applies from (days)",
+      "priority": "Priority",
+      "priorityNote": "Lowest first. Give a specific rule a low number and a catch-all a high one.",
+      "steps": "Steps",
+      "stepKind": "Step {n} goes to",
+      "stepLabel": "What to call this step",
+      "person": "Person",
+      "addStep": "Add a step",
+      "save": "Save the chain",
+      "remove": "Remove",
+      "none": "No chains configured. Leave is decided by one approver, which is the default.",
+      "appliesAll": "applies to every request",
+      "appliesOver": "applies from {days} days",
+      "priorityIs": "priority {priority}",
+      "off": "switched off",
+      "approver": {
+        "REPORTING_MANAGER": "their reporting manager",
+        "USER": "a named person",
+        "PERMISSION": "anybody who may approve leave"
+      }
+    }
+  },
+  "marketplace": {
+    "title": "Shared courses",
+    "subtitle": "Courses other institutes have offered, and the ones you have offered them.",
+    "loadError": "Shared courses could not be loaded.",
+    "actionError": "That could not be done.",
+    "noAccess": {
+      "title": "You do not have access to shared courses",
+      "body": "Ask an administrator for the marketplace permission."
+    },
+    "publish": "Offer a course",
+    "cancel": "Cancel",
+    "withdraw": "Withdraw",
+    "take": "Take a copy",
+    "requested": "Copy requested",
+    "yours": "yours",
+    "lessons": "{count, plural, one {# lesson} other {# lessons}}",
+    "status": {
+      "DRAFT": "draft",
+      "WITHDRAWN": "withdrawn"
+    },
+    "empty": {
+      "title": "Nothing shared yet",
+      "body": "When an institute offers a course it appears here for everybody.",
+      "cta": "Go to courses"
+    },
+    "form": {
+      "course": "Course",
+      "title": "How it appears to others",
+      "summary": "Summary",
+      "note": "Only a published course can be offered. Others take a copy — your own course is not changed by what they do with theirs.",
+      "noCourses": "You have no published courses to offer yet.",
+      "save": "Offer it"
+    },
+    "copies": {
+      "title": "Copies you have asked for"
+    },
+    "copyStatus": {
+      "PENDING": "Queued",
+      "RUNNING": "Copying",
+      "DONE": "Copied — it is in your courses as a draft",
+      "FAILED": "Could not be copied"
+    },
+    "honesty": "A copy is yours: it arrives as a draft, keeps working if the publisher withdraws their listing, and carries no price — there is no payment between institutes in this product."
+  },
+  "evidence": {
+    "title": "Compliance evidence",
+    "subtitle": "What this institute can show, counted from its own records.",
+    "loadError": "The evidence pack could not be loaded.",
+    "noAccess": {
+      "title": "You do not have access to this",
+      "body": "Ask an administrator for the compliance permission."
+    },
+    "generated": "Counted {at}",
+    "measured": "Measured here",
+    "unmeasured": "Not measurable from this application",
+    "unmeasuredNote": "These controls are real, and the evidence for them lives outside the application. Rather than report a number it has not checked, this page says where to look.",
+    "from": "from {source}",
+    "lastAt": "last run {at}",
+    "evidenceLives": "Evidence: {where}",
+    "honesty": "Every number on this page is a count of rows in this institute’s own tables. Nothing here is asserted on the platform’s behalf, and nothing is estimated.",
+    "control": {
+      "ACCESS_CONTROL": "Roles defined",
+      "ACCESS_REVIEW": "Role assignments in force",
+      "AUTHENTICATION": "People with two-factor sign-in",
+      "AUDIT_TRAIL": "Audited actions in the last 30 days",
+      "AUDIT_INTEGRITY": "Audit chain verifies (1 = yes)",
+      "DATA_RETENTION": "Retention policies configured",
+      "LEGAL_HOLD": "Legal holds currently open",
+      "SUBJECT_REQUESTS": "Data-subject requests recorded",
+      "TENANT_ISOLATION": "Active sessions",
+      "BACKUP_RECOVERY": "Backup and restore",
+      "VULNERABILITY_MANAGEMENT": "Dependency and image scanning",
+      "VENDOR_MANAGEMENT": "Subprocessors"
+    }
+  },
+  "attachments": {
+    "none": "No files yet.",
+    "addFile": "Add a file",
+    "caption": "Description",
+    "captionHint": "What the picture shows. This is what someone using a screen reader hears in place of the image, so it is required.",
+    "captionRequired": "Please describe the image before uploading it.",
+    "limit": "Up to {mb} MB. PDF, Word, Excel, text, zip or an image.",
+    "tooLarge": "That file is larger than the {mb} MB limit.",
+    "uploading": "Uploading…",
+    "uploadingPercent": "Uploading… {percent}%",
+    "uploadProgress": "Upload progress",
+    "cancelled": "Upload cancelled.",
+    "removeNamed": "Remove {filename}"
+  },
+  "learners": {
+    "title": "Students",
+    "subtitle": "Who is learning here, what they are enrolled on, and how far through they are.",
+    "searchLabel": "Search by name or email",
+    "search": "Search",
+    "sortBy": "Sort by",
+    "tableCaption": "Students, with their enrolments and progress",
+    "column": {
+      "name": "Student",
+      "active": "In progress",
+      "completed": "Completed",
+      "progress": "Overall progress",
+      "status": "Membership"
+    },
+    "status": {
+      "ACTIVE": "Active",
+      "SUSPENDED": "Suspended"
+    },
+    "percent": "{value}%",
+    "noProgress": "Nothing enrolled",
+    "manageLink": "Add or edit people in the directory →",
+    "loadError": "Could not load the student list.",
+    "noAccess": {
+      "title": "No student access",
+      "body": "Your account cannot see the people in this institute. Ask an administrator."
+    },
+    "empty": {
+      "title": "No students yet",
+      "body": "Invite people and give them the student role, and they will appear here.",
+      "action": "Go to the directory",
+      "filteredTitle": "Nobody matches that search",
+      "filteredBody": "Try a different name or email address.",
+      "clear": "Clear the search"
+    }
+  },
+  "teachers": {
+    "title": "Teachers",
+    "subtitle": "Who teaches here, and what they have authored.",
+    "searchLabel": "Search by name or email",
+    "search": "Search",
+    "tableCaption": "Teachers, with their roles and authored courses",
+    "column": {
+      "name": "Teacher",
+      "roles": "Roles",
+      "courses": "Courses authored",
+      "status": "Membership"
+    },
+    "status": {
+      "ACTIVE": "Active",
+      "SUSPENDED": "Suspended"
+    },
+    "staffLink": "Employment records are in staff →",
+    "loadError": "Could not load the teacher list.",
+    "noAccess": {
+      "title": "No teacher access",
+      "body": "Your account cannot see the people in this institute. Ask an administrator."
+    },
+    "empty": {
+      "title": "No teachers yet",
+      "body": "Invite people and give them the teacher or academic head role, and they will appear here.",
+      "action": "Go to the directory",
+      "filteredTitle": "Nobody matches that search",
+      "filteredBody": "Try a different name or email address.",
+      "clear": "Clear the search"
+    }
+  },
+  "marketing": {
+    "brand": "Akechi Lms",
+    "nav": {
+      "label": "Site",
+      "product": "Product",
+      "solutions": "Solutions",
+      "pricing": "Pricing",
+      "contact": "Contact",
+      "signIn": "Sign in",
+      "dashboard": "Go to dashboard",
+      "open": "Open menu",
+      "close": "Close menu"
+    },
+    "meta": {
+      "homeTitle": "Akechi Lms — one platform for the whole institute",
+      "homeDescription": "Courses, live classes, assessments, fees, admissions and reporting for schools, universities, coaching institutes and corporate academies — one login, one system.",
+      "productTitle": "Product",
+      "productDescription": "Every module in Akechi Lms: courses, learning, assessments, live classes, people, fees, admissions, placements, reports, certificates and AI drafting.",
+      "solutionsTitle": "Solutions",
+      "solutionsDescription": "How schools, universities, coaching institutes and corporate academies run on one deployment of Akechi Lms.",
+      "pricingTitle": "Pricing",
+      "pricingDescription": "Akechi Lms is quoted per institute. What each plan includes, and what every plan includes regardless.",
+      "contactTitle": "Contact",
+      "contactDescription": "Tell us how your institute runs today and we will show you the parts that map onto it."
+    },
+    "hero": {
+      "eyebrow": "Enterprise learning management",
+      "title": "One platform for the whole institute.",
+      "body": "Akechi Lms runs courses, live classes, assessments, fees, admissions and reporting for schools, universities, coaching institutes and corporate academies — from a single login, on one system, with every role seeing the part that belongs to them.",
+      "ctaPrimary": "Talk to us",
+      "ctaSecondary": "See what it does",
+      "ctaDashboard": "Go to your dashboard",
+      "note": "One backend, one database, one interface. It runs in your cloud or ours — the entire stack boots with Docker Compose and needs no managed service to start."
+    },
+    "audiences": {
+      "eyebrow": "Who it is for",
+      "title": "Built for institutions that outgrew a course player",
+      "body": "The same deployment serves a school, a university department, a coaching chain and a corporate academy. What changes is which modules are switched on and what the roles are called — not which system you run.",
+      "items": {
+        "schools": {
+          "title": "Schools",
+          "body": "Timetables, attendance, gradebooks, fee collection, and a parent who sees their own child and nobody else’s."
+        },
+        "universities": {
+          "title": "Universities",
+          "body": "Programmes, batches, question banks, grade scales and the evidence an accreditation review asks for."
+        },
+        "coaching": {
+          "title": "Coaching institutes",
+          "body": "Enquiry to admission to batch, with practice tests and results a parent can follow without a phone call."
+        },
+        "corporate": {
+          "title": "Corporate L&D",
+          "body": "Learning paths, compliance training with an audit trail, and certificates an employer can verify."
+        }
+      }
+    },
+    "features": {
+      "eyebrow": "Capabilities",
+      "title": "The whole institute, not one corner of it",
+      "body": "Each of these is a module in the product today, reachable from the same login. Anything not built yet says so on the screen rather than filling it with an example.",
+      "items": {
+        "courses": {
+          "title": "Courses and curriculum",
+          "body": "Authoring with chapters, lessons and versions, and a catalog learners browse. Publish a new version while the old one keeps running."
+        },
+        "learn": {
+          "title": "The learner surface",
+          "body": "A player that tracks progress, keeps notes, answers questions and works on a phone with no network."
+        },
+        "assess": {
+          "title": "Assessments and assignments",
+          "body": "Question banks, timed attempts, integrity signals, marking queues, and item analysis on the results afterwards."
+        },
+        "live": {
+          "title": "Live classes",
+          "body": "Scheduled sessions with attendance taken from who actually joined, not from who said they would."
+        },
+        "people": {
+          "title": "People and enrolment",
+          "body": "Students, teachers, staff, guardians, batches and bulk enrolment — by invitation, not by passwords handed around."
+        },
+        "finance": {
+          "title": "Fees and finance",
+          "body": "Pricing, invoices, collection and reporting, held in integer minor units against a stated currency. No floating-point money."
+        },
+        "crm": {
+          "title": "Admissions and CRM",
+          "body": "Enquiries, pipelines and applications, fed by the same public web form your own website can post to."
+        },
+        "placements": {
+          "title": "Placements",
+          "body": "Employers, drives, interviews and outcomes, tracked beside the learning record they came from."
+        },
+        "reports": {
+          "title": "Reports and analytics",
+          "body": "A dashboard per role, saved searches, scheduled reports, and exports that run in the background and email themselves."
+        },
+        "certificates": {
+          "title": "Certificates",
+          "body": "Issued on completion, with a public verification page an employer checks without needing an account."
+        },
+        "ai": {
+          "title": "AI that drafts",
+          "body": "Course outlines, lesson drafts and question sets generated from your own material — and reviewed by a person before anyone sees them."
+        },
+        "branding": {
+          "title": "White-label",
+          "body": "Each institute gets its own colours, logo, public website and certificate design, out of one deployment."
+        }
+      }
+    },
+    "single": {
+      "eyebrow": "One system",
+      "title": "One login. One database. One thing to operate.",
+      "body": "Most institutes end up with a course player, a student information system, a fee tool, and a spreadsheet nobody admits to. This is one application: a single backend, a single PostgreSQL database, and a single interface that changes with the role signed into it.",
+      "points": {
+        "roles": {
+          "title": "The role decides the page, not the address",
+          "body": "An administrator, a teacher, a student and a parent all sign in at the same URL and land in the place that belongs to them."
+        },
+        "stack": {
+          "title": "One backend, one database",
+          "body": "A modular monolith rather than a fleet of services: every module shares one transaction, one audit trail, and one thing to back up."
+        },
+        "brand": {
+          "title": "One deployment, every institute",
+          "body": "Tenants are rows, not installations. Adding an institute does not add a server, a build, or a release to keep in step."
+        }
+      }
+    },
+    "trust": {
+      "eyebrow": "Trust",
+      "title": "Built to be handed to an auditor",
+      "body": "These are properties of the system rather than items on a roadmap. Each one is enforced in code and checked on every build.",
+      "items": {
+        "tenancy": {
+          "title": "Isolation by default",
+          "body": "Every tenant-owned query is bound to the signed-in institute, with PostgreSQL row-level security forced underneath as the backstop."
+        },
+        "rbac": {
+          "title": "Deny by default",
+          "body": "Every route carries a permission or is explicitly public, and the build fails when one does not. Permissions live in a catalog, not in components."
+        },
+        "audit": {
+          "title": "Every change recorded",
+          "body": "Mutations emit an event that lands in an audit log — who, what, when, and in which institute — with evidence exports for a review."
+        },
+        "a11y": {
+          "title": "Accessible and multilingual",
+          "body": "WCAG 2.2 AA with automated checks in the build, a keyboard path for everything, and interface languages including Arabic rendered right-to-left."
+        }
+      }
+    },
+    "cta": {
+      "title": "See it against your own institute",
+      "body": "Tell us how you run today and we will show you the parts that map onto it — and say plainly which parts do not.",
+      "primary": "Talk to us",
+      "secondary": "See pricing"
+    },
+    "product": {
+      "title": "What Akechi Lms does",
+      "body": "One modular product rather than a suite that has to be integrated. Switch a module on when you need it; the permissions, the audit trail and the reporting already know about it."
+    },
+    "ai": {
+      "eyebrow": "AI",
+      "title": "AI that drafts. People decide.",
+      "body": "Generation is a starting point and never an authority. Every AI surface in the product produces something a person then edits, approves or throws away — and the product works with the whole of it turned off.",
+      "points": {
+        "outline": {
+          "title": "Course outlines",
+          "body": "Describe the course and get a chapter-and-lesson structure to edit, not a finished course to accept."
+        },
+        "content": {
+          "title": "Lesson drafts",
+          "body": "First drafts of lesson text from your own outline, written into the editor where a teacher rewrites them."
+        },
+        "questions": {
+          "title": "Question generation",
+          "body": "Question sets drawn from lesson content, landing in the bank as drafts for review before an exam ever uses them."
+        },
+        "insight": {
+          "title": "Insights",
+          "body": "Plain summaries of what the dashboards already show, so nobody has to read six charts to find the one that moved."
+        }
+      },
+      "disclaimer": "Nothing generated reaches a learner unreviewed — drafts land in the same review state a human-authored draft does. The provider sits behind an adapter, so it can be swapped, self-hosted, or switched off entirely without touching a feature."
+    },
+    "solutions": {
+      "title": "One product, four ways of working",
+      "body": "The modules below are the same code in every case. What differs is which ones an institute switches on, what its roles are called, and which reports it lives by.",
+      "items": {
+        "schools": {
+          "body": "Class timetables, daily attendance, term gradebooks and fee collection, with a guardian surface that shows a parent their own child and nothing else.",
+          "points": {
+            "a": "Timetables and attendance, with the register taken on a phone",
+            "b": "Gradebooks and grade scales per term, and report cards that follow them",
+            "c": "Fees, invoices and collection tracked in whole minor units",
+            "d": "A guardian login scoped to their own children by permission, not by convention"
+          }
+        },
+        "universities": {
+          "body": "Programmes and batches across departments, question banks shared between examiners, and the evidence trail an accreditation review asks for.",
+          "points": {
+            "a": "Programmes, batches and course versions that run concurrently",
+            "b": "Question banks, timed examinations and item analysis on results",
+            "c": "Grade scales per programme, with gradebooks that respect them",
+            "d": "Compliance evidence and audit exports for a review body"
+          }
+        },
+        "coaching": {
+          "body": "The path from enquiry to enrolled learner, held in one place: a public enquiry form, a pipeline, an application, a batch, and results a parent can follow.",
+          "points": {
+            "a": "Web-to-lead enquiries from your own site into a pipeline",
+            "b": "Applications, admissions and batch allocation",
+            "c": "Practice tests and mock examinations with analysis",
+            "d": "Progress a guardian can read without telephoning the office"
+          }
+        },
+        "corporate": {
+          "body": "Learning paths for a role, compliance training that has to be evidenced, and certificates a hiring manager elsewhere can verify.",
+          "points": {
+            "a": "Learning paths assigned by role, with completion tracked",
+            "b": "Compliance modules with evidence and retention controls",
+            "c": "Certificates with a public verification page",
+            "d": "Reports and scheduled exports for the people who ask for them"
+          }
+        }
+      }
+    },
+    "migration": {
+      "eyebrow": "Getting there",
+      "title": "Moving from what you run today",
+      "body": "Courses, learners and historical results import from CSV, and the API is the same one the interface uses, so nothing is reachable by the product and closed to you. Migration effort is the largest variable in any quote, which is why it is discussed before a number is given."
+    },
+    "pricing": {
+      "title": "Pricing",
+      "body": "Quoted per institute, because the honest answer depends on learner numbers, which modules you switch on, where the data has to live, and how much history comes across.",
+      "plansTitle": "Three ways to start",
+      "plansBody": "The difference between them is scale and obligation, not capability withheld. Nothing in the trust list below is an upgrade.",
+      "recommended": "Most institutes",
+      "onRequest": "Priced on request",
+      "cta": "Request a quote",
+      "included": "Every plan includes the full permission model, the audit trail, row-level tenant isolation, WCAG 2.2 AA interfaces, every interface language, and the ability to run the whole stack yourself. Those are how the product is built, not a tier of it.",
+      "plans": {
+        "institute": {
+          "name": "Institute",
+          "for": "A single school, college or coaching centre.",
+          "points": {
+            "a": "One institute, unlimited roles and staff",
+            "b": "Courses, learning, assessments and live classes",
+            "c": "Fees, attendance and gradebooks",
+            "d": "Email support during business hours"
+          }
+        },
+        "campus": {
+          "name": "Campus",
+          "for": "Several branches or departments under one administration.",
+          "points": {
+            "a": "Multiple institutes with separate branding and websites",
+            "b": "Admissions and CRM, placements, and HR",
+            "c": "Scheduled reports, saved searches and background exports",
+            "d": "Single sign-on with Google, Microsoft or GitHub"
+          }
+        },
+        "enterprise": {
+          "name": "Enterprise",
+          "for": "Groups, universities and corporate academies with their own compliance obligations.",
+          "points": {
+            "a": "Your cloud or ours, including a fully self-hosted deployment",
+            "b": "Compliance evidence, retention policy and GDPR erasure jobs",
+            "c": "Webhooks and API access for the systems you already run",
+            "d": "A named contact and an agreed response time"
+          }
+        }
+      }
+    },
+    "faq": {
+      "title": "Questions we are asked first",
+      "items": {
+        "price": {
+          "q": "Why is there no price on this page?",
+          "a": "Because any number here would be a guess at your learner count, your module list and your migration. We would rather quote once, accurately, than publish a figure that changes in the first conversation."
+        },
+        "migration": {
+          "q": "Can we bring our existing courses and learners across?",
+          "a": "Courses, learners and historical results import from CSV, and everything the interface can do the API can do, so a bulk migration is scriptable. How long it takes depends on what shape the current data is in — that is the part we look at before quoting."
+        },
+        "data": {
+          "q": "Where does our data live, and can we hold it ourselves?",
+          "a": "Wherever you decide. The whole stack — application, PostgreSQL, cache, object storage, search — boots with Docker Compose and depends on no proprietary cloud service. Storage, email, AI and search are adapters, so each can point at your provider or at something you run."
+        },
+        "support": {
+          "q": "What happens after we sign?",
+          "a": "You get an environment, your branding, your roles and your first courses loaded with you rather than handed to you as a task. What that includes and how quickly we answer afterwards is part of the quote, and it is written down rather than implied."
+        }
+      }
+    },
+    "contact": {
+      "title": "Talk to us",
+      "body": "Tell us what you run today and roughly how many learners it serves. We will come back with what maps onto it, what does not, and what it would take to move.",
+      "fields": {
+        "name": "Your name",
+        "email": "Email address",
+        "phone": "Phone number",
+        "message": "How can we help?",
+        "contactHint": "An email address or a phone number — whichever you would rather we used.",
+        "messageHint": "The institute, roughly how many learners, and what you are using today."
+      },
+      "submit": "Send enquiry",
+      "privacy": "What you send here is stored as an enquiry so we can answer it, and is not used for anything else. Ask us to delete it at any time and we will.",
+      "sent": {
+        "title": "Thank you — your enquiry has arrived.",
+        "body": "A person reads these, not an autoresponder. If it is urgent, the email address beside this form reaches us directly."
+      },
+      "errors": {
+        "tooMany": "That is more enquiries than we accept in a minute. Please wait a moment and try again, or email us directly.",
+        "failed": "That could not be sent. Please try again, or email us directly.",
+        "offline": "That could not be sent — the connection dropped. Please check your network and try again."
+      },
+      "expect": {
+        "title": "What happens next",
+        "points": {
+          "a": "A person replies, usually within one working day.",
+          "b": "We ask about your roles, your modules and your data before showing anything.",
+          "c": "You see the product against your own situation, including the parts that do not fit."
+        }
+      },
+      "direct": {
+        "title": "Rather email us?",
+        "body": "This reaches the same people as the form."
+      },
+      "existing": {
+        "title": "Already using Akechi Lms?",
+        "body": "Support requests are faster through your institute’s administrator, who can reach us with your tenant already identified."
+      }
+    },
+    "footer": {
+      "blurb": "One platform for the whole institute — courses, live classes, assessments, fees and reports, from a single login.",
+      "label": "Site",
+      "status": "Service status",
+      "copyright": "© {year} Akechi Lms"
+    }
+  },
+  "profile": {
+    "loadError": "Could not load your profile",
+    "account": "Account",
+    "name": "Name",
+    "email": "Email",
+    "language": "Language",
+    "twoFactor": "Two-step verification",
+    "twoFactorOn": "On",
+    "twoFactorOff": "Off",
+    "institute": "Institute",
+    "instituteName": "Name",
+    "roles": "Your roles",
+    "noRoles": "No roles assigned",
+    "otherInstitutes": "Other institutes",
+    "editInSettings": "Edit in Settings",
+    "phone": "Phone",
+    "phoneNotSet": "Not added"
+  }
+}

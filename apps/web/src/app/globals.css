@@ -1,0 +1,37 @@
+/*
+ * Design tokens live in @akechi/ui and are imported, not copied.
+ *
+ * They were duplicated here while the UI package did not exist; keeping two copies
+ * guarantees they drift, and a token that means one thing in Storybook and another in
+ * the app is worse than no design system at all.
+ */
+@import '@akechi/ui/tokens.css';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    background: var(--surface-bg);
+    color: var(--text-primary);
+    font-feature-settings: 'cv11', 'ss01';
+    -webkit-font-smoothing: antialiased;
+  }
+
+  /* Visible focus everywhere. Removing this is a WCAG 2.2 failure, not a style choice. */
+  :focus-visible {
+    outline: 2px solid var(--brand-500);
+    outline-offset: 2px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+}

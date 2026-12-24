@@ -1,0 +1,108 @@
+{
+  "courses": {
+    "subtitle": "Create and manage your course catalog.",
+    "empty": {
+      "body": "Create your first course to start building your catalog."
+    },
+    "form": {
+      "selfEnrolment": "Open for self-enrollment"
+    }
+  },
+  "categories": {
+    "subtitle": "Organize your catalog into categories."
+  },
+  "enrollments": {
+    "status": {
+      "CANCELLED": "Canceled"
+    },
+    "enroll": "Enroll",
+    "enrollError": "Could not enroll that learner. Check the email address and try again.",
+    "empty": {
+      "body": "Enroll a learner by their email address to give them access."
+    },
+    "bulk": {
+      "toggle": "Enroll several at once",
+      "tooMany": "Enroll at most {max} learners at a time.",
+      "submit": "{count, plural, =0 {Enroll all} other {Enroll #}}",
+      "error": "Could not enroll those learners. Try again."
+    }
+  },
+  "batches": {
+    "empty": "No batches yet. Create one to organize learners into sections.",
+    "deleteConfirm": "Delete the batch “{name}”? Its learners keep their enrollments."
+  },
+  "invites": {
+    "subtitle": "Share a code so learners can enroll themselves.",
+    "empty": "No invite codes yet. Generate one to let learners self-enroll."
+  },
+  "player": {
+    "notEnrolled": {
+      "body": "Ask an administrator to enroll you, then it will appear under My courses."
+    }
+  },
+  "notificationsInbox": {
+    "emptyHint": "Answers to your questions and new enrollments show up here."
+  },
+  "crm": {
+    "applications": {
+      "enrol": "Enroll them",
+      "inviteHelp": "They have no account yet. This emails them an invitation; come back and enroll them once they have accepted it."
+    }
+  },
+  "institute": {
+    "brandColorLabel": "Brand color",
+    "brandColorHex": "Brand color hex value",
+    "accentColorLabel": "Accent color",
+    "accentColorHex": "Accent color hex value"
+  },
+  "security": {
+    "sessionsSubtitle": "End a session you do not recognize."
+  },
+  "compliance": {
+    "exportEnrollments": "Enrollments"
+  },
+  "live": {
+    "status": {
+      "CANCELLED": "Canceled"
+    }
+  },
+  "family": {
+    "status": {
+      "CANCELLED": "Canceled"
+    }
+  },
+  "reports": {
+    "saved": {
+      "empty": {
+        "body": "Build one to ask a question of your enrollments, enquiries, marks or takings."
+      }
+    },
+    "entities": {
+      "enrollments": "Enrollments"
+    },
+    "widgets": {
+      "completions": {
+        "caption": "Enrollments finished"
+      }
+    }
+  },
+  "interviews": {
+    "status": {
+      "CANCELLED": "Canceled"
+    }
+  },
+  "exports": {
+    "entities": {
+      "enrollments": "Enrollments"
+    }
+  },
+  "practice": {
+    "subtitle": "Practice answering, and get feedback. Nobody else can see any of this."
+  },
+  "attachments": {
+    "cancelled": "Upload canceled."
+  },
+  "learners": {
+    "tableCaption": "Students, with their enrollments and progress"
+  }
+}
